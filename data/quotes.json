@@ -1,0 +1,46 @@
+[
+  {
+    "id": "RFQ-2026-137057",
+    "createdAt": "2026-11-24T19:32:11.118Z",
+    "name": "Marcus Brody",
+    "email": "mbrody@nexustech.com",
+    "company": "Nexus Tech Systems",
+    "phone": "(315) 555-9012",
+    "urgency": "immediate",
+    "details": "Requesting volume pricing for 50x AddOn 100G transceivers and 12x Cisco 9300 switches.",
+    "items": [],
+    "fileName": null,
+    "fileSize": null,
+    "status": "In Review",
+    "assignedTo": "Senior IT Procurement Specialist"
+  },
+  {
+    "id": "RFQ-2026-396753",
+    "createdAt": "2026-11-24T19:31:57.013Z",
+    "name": "Anonymous Contact",
+    "email": "",
+    "company": "Not Specified",
+    "phone": "",
+    "urgency": "standard",
+    "details": "",
+    "items": [],
+    "fileName": null,
+    "fileSize": null,
+    "status": "In Review",
+    "assignedTo": "Senior IT Procurement Specialist"
+  },
+  {
+    "id": "RFQ-2026-108421",
+    "createdAt": "2026-11-24T18:15:30.000Z",
+    "name": "David Henderson",
+    "email": "dhenderson@acmecloud.io",
+    "company": "Acme Cloud Infrastructure",
+    "phone": "(315) 555-8491",
+    "urgency": "immediate",
+    "details": "Need volume quote for (10) Dell PowerEdge R750xs and (24) Cisco Catalyst 9300 48-port switches for Data Center expansion.",
+    "fileName": "Acme_Q4_BOM_Expansion.xlsx",
+    "fileSize": 45210,
+    "status": "In Review",
+    "assignedTo": "Senior Enterprise Specialist"
+  }
+]

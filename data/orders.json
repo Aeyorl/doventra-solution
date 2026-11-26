@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ORD-2026-63418",
+    "createdAt": "2026-11-26T17:51:56.738Z",
+    "customer": {
+      "name": "Ayomide Apeh",
+      "email": "aeyod7@gmail.com",
+      "company": "Aetospatial",
+      "phone": "08140982821"
+    },
+    "paymentMethod": "Net 30 Enterprise Terms",
+    "poNumber": "PO-572393",
+    "shippingAddress": "kurudu barracks phase 4",
+    "items": [
+      {
+        "id": "p1",
+        "title": "LG 50UL3Q-E signage display 50\" LED 4K UHD WebOS 16/7",
+        "sku": "50UL3Q-E",
+        "price": 465.99,
+        "image": "/assets/images/tE2I4PBw5Ua_2cc4YAQyUw.c-m_23674a2b-a4fd-4560-a63a-7283a240c4cd.jpg",
+        "quantity": 2
+      },
+      {
+        "id": "p14",
+        "title": "HPE Aruba Networking CX 6300M 24-port SFP+ and 4-port SFP56 Switch High-Performance Layer 3",
+        "sku": "JL658A",
+        "price": 4890,
+        "image": "/assets/images/image_35.png",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 5821.98,
+    "shipping": 0,
+    "tax": 0,
+    "total": 5821.98,
+    "status": "Order Placed - Factory Dispatch"
+  },
+  {
+    "id": "ORD-2026-20748",
+    "createdAt": "2026-11-24T19:32:11.122Z",
+    "customer": {
+      "name": "Elena Rostova",
+      "email": "elena@vanguardit.com",
+      "company": "Vanguard IT Infrastructure",
+      "phone": "(315) 555-4422"
+    },
+    "paymentMethod": "Net 30 Enterprise Terms",
+    "poNumber": "PO-VG-2026-908",
+    "shippingAddress": "450 Industrial Parkway, Syracuse, NY 13202",
+    "items": [
+      {
+        "id": "p11",
+        "title": "Cisco Catalyst 9300 48-Port PoE+ Switch",
+        "sku": "C9300-48P-E",
+        "price": 3450,
+        "quantity": 2
+      },
+      {
+        "id": "p12",
+        "title": "APC Smart-UPS On-Line SRT 3000VA",
+        "sku": "SRT3000RMXLA",
+        "price": 2680,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 9580,
+    "shipping": 0,
+    "tax": 0,
+    "total": 9580,
+    "status": "Order Placed - Factory Dispatch"
+  },
+  {
+    "id": "ORD-2026-89102",
+    "createdAt": "2026-11-24T19:30:00.000Z",
+    "customer": {
+      "name": "Sarah Jenkins",
+      "email": "sjenkins@metrohealth.org",
+      "company": "Metro Health Systems",
+      "phone": "(315) 555-0210"
+    },
+    "paymentMethod": "Net 30 Enterprise Terms",
+    "poNumber": "PO-99412-MH",
+    "shippingAddress": "742 Evergreen Terrace, Rochester, NY 14620",
+    "items": [
+      {
+        "id": "p1",
+        "title": "LG 50UL3Q-E signage display 50\" LED 4K UHD WebOS 16/7",
+        "sku": "50UL3Q-E",
+        "price": 465.99,
+        "quantity": 4
+      },
+      {
+        "id": "p12",
+        "title": "APC Smart-UPS On-Line SRT 3000VA 120V 2U Rackmount",
+        "sku": "SRT3000RMXLA",
+        "price": 2680,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 4543.96,
+    "shipping": 0,
+    "tax": 0,
+    "total": 4543.96,
+    "status": "Processing - Factory Dispatch"
+  }
+]

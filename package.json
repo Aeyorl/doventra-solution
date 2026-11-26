@@ -1,0 +1,19 @@
+{
+  "name": "doventrasolution-clone",
+  "version": "1.0.0",
+  "description": "Pixel-perfect, fully interactive clone of https://doventrasolution.com/",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "enterprise-it",
+    "hardware",
+    "ecommerce",
+    "clone",
+    "doventrasolution"
+  ],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,3507 @@
+<div id="shopify-section-template--34414558380285__products_collection_section_r4RRaK" class="shopify-section">
+
+<section class="products-section">
+  <div class="products-container"><div class="products-header">
+      <div class="header-left"><h2 class="products-heading">Featured Enterprise Hardware</h2></div><div class="header-right">
+          <a href="/collections/featured-enterprise-hardware" class="btn-view-all">
+            View All
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M7 4L13 10L7 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div></div><div class="products-grid">
+
+<style>
+  /* Product Card Scoped Styles */
+  .custom-product-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    padding: 16px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 260px;
+  }
+
+  /* Header - Stock & SKU */
+  .custom-product-card .product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .custom-product-card .stock-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+
+  .custom-product-card .stock-badge.in-stock {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .custom-product-card .stock-badge.out-of-stock {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+
+  .custom-product-card .stock-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .custom-product-card .product-sku {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  /* Product Image */
+  .custom-product-card .product-image-link {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .custom-product-card .product-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .custom-product-card .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+
+  .custom-product-card .product-image .secondary-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+
+  .custom-product-card:hover .product-image .secondary-image {
+    opacity: 1;
+  }
+
+  .custom-product-card .product-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+  }
+
+  /* Product Info */
+  .custom-product-card .product-info {
+    flex: 1;
+    margin-bottom: 14px;
+  }
+
+  .custom-product-card .product-vendor {
+    font-size: 11px;
+    color: #64748b;
+    margin: 0 0 6px 0;
+    font-weight: 500;
+  }
+
+  .custom-product-card .product-title-link {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .custom-product-card .product-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0 !important;
+    line-height: 1.3;
+    transition: color 0.3s ease;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .custom-product-card:hover .product-title {
+    color: #2563eb;
+  }
+
+  .custom-product-card .product-description {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+    margin: 0;
+    min-height: 54px
+  }
+
+  /* Footer - Price & Buttons */
+  .custom-product-card .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .custom-product-card .product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .custom-product-card .price-label {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  .custom-product-card .price-amount {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0D35A5;
+  }
+
+  .custom-product-card .compare-price {
+    font-size: 14px;
+    color: #94a3b8;
+    text-decoration: line-through;
+  }
+
+  /* Actions wrapper */
+  .custom-product-card .product-actions {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Status message — absolute above buttons */
+  .custom-product-card .product-compare-status {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    right: 0;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  /* Buttons row */
+  .custom-product-card .product-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .custom-product-card .product-form {
+    margin: 0;
+  }
+
+  /* Tooltip wrapper */
+  .custom-product-card .btn-tooltip-wrap {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e293b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 10;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid transparent;
+    border-top-color: #1e293b;
+  }
+
+  .custom-product-card .btn-tooltip-wrap:hover .btn-tooltip {
+    opacity: 1;
+  }
+
+  /* Shared icon button style */
+  .custom-product-card .btn-icon-action {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+  }
+
+  /* Add to Cart */
+  .custom-product-card .btn-icon-action.btn-add-to-cart {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:hover:not(:disabled) {
+    background: #1e40af;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.35);
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+  }
+
+  /* Compare */
+  .custom-product-card .btn-icon-action.btn-compare {
+    background: #ffffff;
+    color: #0D35A5;
+    border: 1.5px solid #0D35A5;
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare:hover {
+    background: #0D35A5;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.25);
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare.is-added {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .custom-product-card .product-footer {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+</style><div class="custom-product-card"><div class="product-header"><span class="stock-badge in-stock">
+        
+        IN STOCK
+      </span><span class="product-sku">50UL3Q-E</span></div><a href="/products/lg-50ul3q-e-signage-display-digital-signage-flat-panel-50-led-wi-fi-350-cdm-4k-ultra-hd-black-webos-167-50ul3q-e" class="product-image-link">
+    <div class="product-image"><img
+          class="primary-image"
+          src="//buyitsolutions.com/cdn/shop/files/tE2I4PBw5Ua_2cc4YAQyUw.c-m_23674a2b-a4fd-4560-a63a-7283a240c4cd.jpg?v=1777477031&width=600"
+          alt="LG 50UL3Q-E signage display Digital signage flat panel 50&quot; LED Wi-Fi 350 cd/m² 4K Ultra HD Black WebOS 16/7"
+          loading="lazy"
+        ><img
+            class="secondary-image"
+            src="//buyitsolutions.com/cdn/shop/files/z-oi6glYaEyQwvsAypCAXg.c-m_5fc542ad-5f2b-4739-9e79-495e242d0034.jpg?v=1777477030&width=600"
+            alt="LG 50UL3Q-E signage display Digital signage flat panel 50&quot; LED Wi-Fi 350 cd/m² 4K Ultra HD Black WebOS 16/7"
+            loading="lazy"
+          ></div>
+  </a><div class="product-info"><p class="product-vendor">LG</p><a href="/products/lg-50ul3q-e-signage-display-digital-signage-flat-panel-50-led-wi-fi-350-cdm-4k-ultra-hd-black-webos-167-50ul3q-e" class="product-title-link">
+      <h3 class="product-title">LG 50UL3Q-E signage display Digital signage flat panel 50" LED Wi-Fi 350 cd/m² 4K Ultra HD Black WebOS 16/7</h3>
+    </a><p class="product-description">50", 3840 × 2160 (UHD), 16:9, 60Hz, HDMI (3),...</p></div><div class="product-footer">
+    <div class="product-price">
+      <span class="price-label">Price</span>
+      <span class="price-amount">$465.99</span></div>
+
+    <div class="product-actions"><div
+        class="product-compare-status"
+        id="compare-status-lg_50ul3q_e_signage_display_digital_signage_flat_panel_50_led_wi_fi_350_cdm_4k_ultra_hd_black_webos_167_50ul3q_e"
+        aria-live="polite"
+      ></div>
+
+      <div class="product-buttons"><form method="post" action="/cart/add" class="product-form">
+          <input type="hidden" name="id" value="47476932641021">
+          <div class="btn-tooltip-wrap">
+            <button
+              type="submit"
+              class="btn-icon-action btn-add-to-cart"
+              aria-label="Add to cart"
+              
+            ><svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg></button>
+            <span class="btn-tooltip">Add to cart</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    document.querySelectorAll('.btn-compare[data-compare-handle]').forEach(function (btn) {
+      var handle = btn.dataset.compareHandle;
+      var statusId = btn.dataset.compareStatusId;
+      var statusEl = document.getElementById(statusId);
+
+      /* Reflect existing state on load — only update button, not status text */
+      var list = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+      if (list.includes(handle)) {
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+      }
+
+      btn.addEventListener('click', function () {
+        var compareList = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+
+        if (!statusEl) return;
+
+        /* Already added — show already in list */
+        if (compareList.includes(handle)) {
+          statusEl.textContent = 'Added to list';
+          statusEl.style.color = '#2e7d32';
+          return;
+        }
+
+        /* Max 4 */
+        if (compareList.length >= 4) {
+          statusEl.textContent = 'List is full (4 max)';
+          statusEl.style.color = '#e22120';
+          return;
+        }
+
+        /* Add — show success first */
+        compareList.push(handle);
+        localStorage.setItem('bis_compare', JSON.stringify(compareList));
+
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+
+        statusEl.textContent = 'Added to Compare';
+        statusEl.style.color = '#2e7d32';
+
+        /* Notify compare bar */
+        window.dispatchEvent(new Event('compare:list:updated'));
+
+        /* Auto-clear status after 3s */
+        setTimeout(function () {
+          statusEl.textContent = '';
+        }, 3000);
+      });
+    });
+  })();
+</script>
+
+
+<style>
+  /* Product Card Scoped Styles */
+  .custom-product-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    padding: 16px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 260px;
+  }
+
+  /* Header - Stock & SKU */
+  .custom-product-card .product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .custom-product-card .stock-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+
+  .custom-product-card .stock-badge.in-stock {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .custom-product-card .stock-badge.out-of-stock {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+
+  .custom-product-card .stock-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .custom-product-card .product-sku {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  /* Product Image */
+  .custom-product-card .product-image-link {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .custom-product-card .product-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .custom-product-card .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+
+  .custom-product-card .product-image .secondary-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+
+  .custom-product-card:hover .product-image .secondary-image {
+    opacity: 1;
+  }
+
+  .custom-product-card .product-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+  }
+
+  /* Product Info */
+  .custom-product-card .product-info {
+    flex: 1;
+    margin-bottom: 14px;
+  }
+
+  .custom-product-card .product-vendor {
+    font-size: 11px;
+    color: #64748b;
+    margin: 0 0 6px 0;
+    font-weight: 500;
+  }
+
+  .custom-product-card .product-title-link {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .custom-product-card .product-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0 !important;
+    line-height: 1.3;
+    transition: color 0.3s ease;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .custom-product-card:hover .product-title {
+    color: #2563eb;
+  }
+
+  .custom-product-card .product-description {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+    margin: 0;
+    min-height: 54px
+  }
+
+  /* Footer - Price & Buttons */
+  .custom-product-card .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .custom-product-card .product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .custom-product-card .price-label {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  .custom-product-card .price-amount {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0D35A5;
+  }
+
+  .custom-product-card .compare-price {
+    font-size: 14px;
+    color: #94a3b8;
+    text-decoration: line-through;
+  }
+
+  /* Actions wrapper */
+  .custom-product-card .product-actions {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Status message — absolute above buttons */
+  .custom-product-card .product-compare-status {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    right: 0;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  /* Buttons row */
+  .custom-product-card .product-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .custom-product-card .product-form {
+    margin: 0;
+  }
+
+  /* Tooltip wrapper */
+  .custom-product-card .btn-tooltip-wrap {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e293b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 10;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid transparent;
+    border-top-color: #1e293b;
+  }
+
+  .custom-product-card .btn-tooltip-wrap:hover .btn-tooltip {
+    opacity: 1;
+  }
+
+  /* Shared icon button style */
+  .custom-product-card .btn-icon-action {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+  }
+
+  /* Add to Cart */
+  .custom-product-card .btn-icon-action.btn-add-to-cart {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:hover:not(:disabled) {
+    background: #1e40af;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.35);
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+  }
+
+  /* Compare */
+  .custom-product-card .btn-icon-action.btn-compare {
+    background: #ffffff;
+    color: #0D35A5;
+    border: 1.5px solid #0D35A5;
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare:hover {
+    background: #0D35A5;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.25);
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare.is-added {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .custom-product-card .product-footer {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+</style><div class="custom-product-card"><div class="product-header"><span class="stock-badge in-stock">
+        
+        IN STOCK
+      </span><span class="product-sku">55UL3Q-E</span></div><a href="/products/lg-55ul3q-e-signage-display-digital-signage-flat-panel-55-led-wi-fi-350-cdm-4k-ultra-hd-black-167-55ul3q-e" class="product-image-link">
+    <div class="product-image"><img
+          class="primary-image"
+          src="//buyitsolutions.com/cdn/shop/files/hww4Je4SOEmTpP7yvTdhTQ.c-m.jpg?v=1777477004&width=600"
+          alt="LG 55UL3Q-E signage display Digital signage flat panel 55&quot; LED Wi-Fi 350 cd/m² 4K Ultra HD Black 16/7"
+          loading="lazy"
+        ><img
+            class="secondary-image"
+            src="//buyitsolutions.com/cdn/shop/files/MwHfAr6NUG6C8BwX_wRhw.c-m.jpg?v=1777477004&width=600"
+            alt="LG 55UL3Q-E signage display Digital signage flat panel 55&quot; LED Wi-Fi 350 cd/m² 4K Ultra HD Black 16/7"
+            loading="lazy"
+          ></div>
+  </a><div class="product-info"><p class="product-vendor">LG</p><a href="/products/lg-55ul3q-e-signage-display-digital-signage-flat-panel-55-led-wi-fi-350-cdm-4k-ultra-hd-black-167-55ul3q-e" class="product-title-link">
+      <h3 class="product-title">LG 55UL3Q-E signage display Digital signage flat panel 55" LED Wi-Fi 350 cd/m² 4K Ultra HD Black 16/7</h3>
+    </a><p class="product-description">55", 3840 × 2160 (UHD), 16:9, 60Hz, HDMI (3),...</p></div><div class="product-footer">
+    <div class="product-price">
+      <span class="price-label">Price</span>
+      <span class="price-amount">$512.70</span></div>
+
+    <div class="product-actions"><div
+        class="product-compare-status"
+        id="compare-status-lg_55ul3q_e_signage_display_digital_signage_flat_panel_55_led_wi_fi_350_cdm_4k_ultra_hd_black_167_55ul3q_e"
+        aria-live="polite"
+      ></div>
+
+      <div class="product-buttons"><form method="post" action="/cart/add" class="product-form">
+          <input type="hidden" name="id" value="47476930445565">
+          <div class="btn-tooltip-wrap">
+            <button
+              type="submit"
+              class="btn-icon-action btn-add-to-cart"
+              aria-label="Add to cart"
+              
+            ><svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg></button>
+            <span class="btn-tooltip">Add to cart</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    document.querySelectorAll('.btn-compare[data-compare-handle]').forEach(function (btn) {
+      var handle = btn.dataset.compareHandle;
+      var statusId = btn.dataset.compareStatusId;
+      var statusEl = document.getElementById(statusId);
+
+      /* Reflect existing state on load — only update button, not status text */
+      var list = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+      if (list.includes(handle)) {
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+      }
+
+      btn.addEventListener('click', function () {
+        var compareList = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+
+        if (!statusEl) return;
+
+        /* Already added — show already in list */
+        if (compareList.includes(handle)) {
+          statusEl.textContent = 'Added to list';
+          statusEl.style.color = '#2e7d32';
+          return;
+        }
+
+        /* Max 4 */
+        if (compareList.length >= 4) {
+          statusEl.textContent = 'List is full (4 max)';
+          statusEl.style.color = '#e22120';
+          return;
+        }
+
+        /* Add — show success first */
+        compareList.push(handle);
+        localStorage.setItem('bis_compare', JSON.stringify(compareList));
+
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+
+        statusEl.textContent = 'Added to Compare';
+        statusEl.style.color = '#2e7d32';
+
+        /* Notify compare bar */
+        window.dispatchEvent(new Event('compare:list:updated'));
+
+        /* Auto-clear status after 3s */
+        setTimeout(function () {
+          statusEl.textContent = '';
+        }, 3000);
+      });
+    });
+  })();
+</script>
+
+
+<style>
+  /* Product Card Scoped Styles */
+  .custom-product-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    padding: 16px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 260px;
+  }
+
+  /* Header - Stock & SKU */
+  .custom-product-card .product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .custom-product-card .stock-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+
+  .custom-product-card .stock-badge.in-stock {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .custom-product-card .stock-badge.out-of-stock {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+
+  .custom-product-card .stock-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .custom-product-card .product-sku {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  /* Product Image */
+  .custom-product-card .product-image-link {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .custom-product-card .product-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .custom-product-card .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+
+  .custom-product-card .product-image .secondary-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+
+  .custom-product-card:hover .product-image .secondary-image {
+    opacity: 1;
+  }
+
+  .custom-product-card .product-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+  }
+
+  /* Product Info */
+  .custom-product-card .product-info {
+    flex: 1;
+    margin-bottom: 14px;
+  }
+
+  .custom-product-card .product-vendor {
+    font-size: 11px;
+    color: #64748b;
+    margin: 0 0 6px 0;
+    font-weight: 500;
+  }
+
+  .custom-product-card .product-title-link {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .custom-product-card .product-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0 !important;
+    line-height: 1.3;
+    transition: color 0.3s ease;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .custom-product-card:hover .product-title {
+    color: #2563eb;
+  }
+
+  .custom-product-card .product-description {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+    margin: 0;
+    min-height: 54px
+  }
+
+  /* Footer - Price & Buttons */
+  .custom-product-card .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .custom-product-card .product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .custom-product-card .price-label {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  .custom-product-card .price-amount {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0D35A5;
+  }
+
+  .custom-product-card .compare-price {
+    font-size: 14px;
+    color: #94a3b8;
+    text-decoration: line-through;
+  }
+
+  /* Actions wrapper */
+  .custom-product-card .product-actions {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Status message — absolute above buttons */
+  .custom-product-card .product-compare-status {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    right: 0;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  /* Buttons row */
+  .custom-product-card .product-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .custom-product-card .product-form {
+    margin: 0;
+  }
+
+  /* Tooltip wrapper */
+  .custom-product-card .btn-tooltip-wrap {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e293b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 10;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid transparent;
+    border-top-color: #1e293b;
+  }
+
+  .custom-product-card .btn-tooltip-wrap:hover .btn-tooltip {
+    opacity: 1;
+  }
+
+  /* Shared icon button style */
+  .custom-product-card .btn-icon-action {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+  }
+
+  /* Add to Cart */
+  .custom-product-card .btn-icon-action.btn-add-to-cart {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:hover:not(:disabled) {
+    background: #1e40af;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.35);
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+  }
+
+  /* Compare */
+  .custom-product-card .btn-icon-action.btn-compare {
+    background: #ffffff;
+    color: #0D35A5;
+    border: 1.5px solid #0D35A5;
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare:hover {
+    background: #0D35A5;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.25);
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare.is-added {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .custom-product-card .product-footer {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+</style><div class="custom-product-card"><div class="product-header"><span class="stock-badge in-stock">
+        
+        IN STOCK
+      </span><span class="product-sku">55UH7Q-E</span></div><a href="/products/lg-55uh7q-e-signage-display-digital-signage-flat-panel-55-led-700-cdm-4k-ultra-hd-black-webos-247-55uh7q-e" class="product-image-link">
+    <div class="product-image"><img
+          class="primary-image"
+          src="//buyitsolutions.com/cdn/shop/files/d837qnS_hkuqroJtsdKsyA.c-m.jpg?v=1784029663&width=600"
+          alt="LG 55UH7Q-E signage display Digital signage flat panel 55&quot; LED 700 cd/m² 4K Ultra HD Black WebOS 24/7"
+          loading="lazy"
+        ><img
+            class="secondary-image"
+            src="//buyitsolutions.com/cdn/shop/files/McGPk8cag0SFjk9KLJSbOA.c-m.jpg?v=1784029663&width=600"
+            alt="LG 55UH7Q-E signage display Digital signage flat panel 55&quot; LED 700 cd/m² 4K Ultra HD Black WebOS 24/7"
+            loading="lazy"
+          ></div>
+  </a><div class="product-info"><p class="product-vendor">LG</p><a href="/products/lg-55uh7q-e-signage-display-digital-signage-flat-panel-55-led-700-cdm-4k-ultra-hd-black-webos-247-55uh7q-e" class="product-title-link">
+      <h3 class="product-title">LG 55UH7Q-E signage display Digital signage flat panel 55" LED 700 cd/m² 4K Ultra HD Black WebOS 24/7</h3>
+    </a><p class="product-description">55" UHD Signage UH7Q-E Series, 3840 x 2160 (UHD),...</p></div><div class="product-footer">
+    <div class="product-price">
+      <span class="price-label">Price</span>
+      <span class="price-amount">$1,131.31</span></div>
+
+    <div class="product-actions"><div
+        class="product-compare-status"
+        id="compare-status-lg_55uh7q_e_signage_display_digital_signage_flat_panel_55_led_700_cdm_4k_ultra_hd_black_webos_247_55uh7q_e"
+        aria-live="polite"
+      ></div>
+
+      <div class="product-buttons"><form method="post" action="/cart/add" class="product-form">
+          <input type="hidden" name="id" value="47841984184573">
+          <div class="btn-tooltip-wrap">
+            <button
+              type="submit"
+              class="btn-icon-action btn-add-to-cart"
+              aria-label="Add to cart"
+              
+            ><svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg></button>
+            <span class="btn-tooltip">Add to cart</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    document.querySelectorAll('.btn-compare[data-compare-handle]').forEach(function (btn) {
+      var handle = btn.dataset.compareHandle;
+      var statusId = btn.dataset.compareStatusId;
+      var statusEl = document.getElementById(statusId);
+
+      /* Reflect existing state on load — only update button, not status text */
+      var list = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+      if (list.includes(handle)) {
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+      }
+
+      btn.addEventListener('click', function () {
+        var compareList = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+
+        if (!statusEl) return;
+
+        /* Already added — show already in list */
+        if (compareList.includes(handle)) {
+          statusEl.textContent = 'Added to list';
+          statusEl.style.color = '#2e7d32';
+          return;
+        }
+
+        /* Max 4 */
+        if (compareList.length >= 4) {
+          statusEl.textContent = 'List is full (4 max)';
+          statusEl.style.color = '#e22120';
+          return;
+        }
+
+        /* Add — show success first */
+        compareList.push(handle);
+        localStorage.setItem('bis_compare', JSON.stringify(compareList));
+
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+
+        statusEl.textContent = 'Added to Compare';
+        statusEl.style.color = '#2e7d32';
+
+        /* Notify compare bar */
+        window.dispatchEvent(new Event('compare:list:updated'));
+
+        /* Auto-clear status after 3s */
+        setTimeout(function () {
+          statusEl.textContent = '';
+        }, 3000);
+      });
+    });
+  })();
+</script>
+
+
+<style>
+  /* Product Card Scoped Styles */
+  .custom-product-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    padding: 16px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 260px;
+  }
+
+  /* Header - Stock & SKU */
+  .custom-product-card .product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .custom-product-card .stock-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+
+  .custom-product-card .stock-badge.in-stock {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .custom-product-card .stock-badge.out-of-stock {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+
+  .custom-product-card .stock-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .custom-product-card .product-sku {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  /* Product Image */
+  .custom-product-card .product-image-link {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .custom-product-card .product-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .custom-product-card .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+
+  .custom-product-card .product-image .secondary-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+
+  .custom-product-card:hover .product-image .secondary-image {
+    opacity: 1;
+  }
+
+  .custom-product-card .product-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+  }
+
+  /* Product Info */
+  .custom-product-card .product-info {
+    flex: 1;
+    margin-bottom: 14px;
+  }
+
+  .custom-product-card .product-vendor {
+    font-size: 11px;
+    color: #64748b;
+    margin: 0 0 6px 0;
+    font-weight: 500;
+  }
+
+  .custom-product-card .product-title-link {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .custom-product-card .product-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0 !important;
+    line-height: 1.3;
+    transition: color 0.3s ease;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .custom-product-card:hover .product-title {
+    color: #2563eb;
+  }
+
+  .custom-product-card .product-description {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+    margin: 0;
+    min-height: 54px
+  }
+
+  /* Footer - Price & Buttons */
+  .custom-product-card .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .custom-product-card .product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .custom-product-card .price-label {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  .custom-product-card .price-amount {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0D35A5;
+  }
+
+  .custom-product-card .compare-price {
+    font-size: 14px;
+    color: #94a3b8;
+    text-decoration: line-through;
+  }
+
+  /* Actions wrapper */
+  .custom-product-card .product-actions {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Status message — absolute above buttons */
+  .custom-product-card .product-compare-status {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    right: 0;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  /* Buttons row */
+  .custom-product-card .product-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .custom-product-card .product-form {
+    margin: 0;
+  }
+
+  /* Tooltip wrapper */
+  .custom-product-card .btn-tooltip-wrap {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e293b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 10;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid transparent;
+    border-top-color: #1e293b;
+  }
+
+  .custom-product-card .btn-tooltip-wrap:hover .btn-tooltip {
+    opacity: 1;
+  }
+
+  /* Shared icon button style */
+  .custom-product-card .btn-icon-action {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+  }
+
+  /* Add to Cart */
+  .custom-product-card .btn-icon-action.btn-add-to-cart {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:hover:not(:disabled) {
+    background: #1e40af;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.35);
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+  }
+
+  /* Compare */
+  .custom-product-card .btn-icon-action.btn-compare {
+    background: #ffffff;
+    color: #0D35A5;
+    border: 1.5px solid #0D35A5;
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare:hover {
+    background: #0D35A5;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.25);
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare.is-added {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .custom-product-card .product-footer {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+</style><div class="custom-product-card"><div class="product-header"><span class="stock-badge in-stock">
+        
+        IN STOCK
+      </span><span class="product-sku">55UL5Q-M</span></div><a href="/products/lg-55ul5q-m-signage-display-digital-signage-flat-panel-55-led-wi-fi-500-cdm-4k-ultra-hd-black-webos-247-55ul5q-m" class="product-image-link">
+    <div class="product-image"><img
+          class="primary-image"
+          src="//buyitsolutions.com/cdn/shop/files/jYe9MahodUi0SmzYL11Egw.c-m_7027249b-a107-4a3d-8eb7-36566747599b.jpg?v=1782570225&width=600"
+          alt="LG 55UL5Q-M signage display Digital signage flat panel 55&quot; LED Wi-Fi 500 cd/m² 4K Ultra HD Black WebOS 24/7"
+          loading="lazy"
+        ><img
+            class="secondary-image"
+            src="//buyitsolutions.com/cdn/shop/files/xRJUmBTnVkqw4_B6dtbW-Q.c-m_02e93210-f9c5-4cda-89e4-0c9685369af6.jpg?v=1782570225&width=600"
+            alt="LG 55UL5Q-M signage display Digital signage flat panel 55&quot; LED Wi-Fi 500 cd/m² 4K Ultra HD Black WebOS 24/7"
+            loading="lazy"
+          ></div>
+  </a><div class="product-info"><p class="product-vendor">LG</p><a href="/products/lg-55ul5q-m-signage-display-digital-signage-flat-panel-55-led-wi-fi-500-cdm-4k-ultra-hd-black-webos-247-55ul5q-m" class="product-title-link">
+      <h3 class="product-title">LG 55UL5Q-M signage display Digital signage flat panel 55" LED Wi-Fi 500 cd/m² 4K Ultra HD Black WebOS 24/7</h3>
+    </a><p class="product-description">55”, 3,840 x 2,160 (4K UHD), 500 nits (Typ.),...</p></div><div class="product-footer">
+    <div class="product-price">
+      <span class="price-label">Price</span>
+      <span class="price-amount">$540.95</span></div>
+
+    <div class="product-actions"><div
+        class="product-compare-status"
+        id="compare-status-lg_55ul5q_m_signage_display_digital_signage_flat_panel_55_led_wi_fi_500_cdm_4k_ultra_hd_black_webos_247_55ul5q_m"
+        aria-live="polite"
+      ></div>
+
+      <div class="product-buttons"><form method="post" action="/cart/add" class="product-form">
+          <input type="hidden" name="id" value="47764942061821">
+          <div class="btn-tooltip-wrap">
+            <button
+              type="submit"
+              class="btn-icon-action btn-add-to-cart"
+              aria-label="Add to cart"
+              
+            ><svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg></button>
+            <span class="btn-tooltip">Add to cart</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    document.querySelectorAll('.btn-compare[data-compare-handle]').forEach(function (btn) {
+      var handle = btn.dataset.compareHandle;
+      var statusId = btn.dataset.compareStatusId;
+      var statusEl = document.getElementById(statusId);
+
+      /* Reflect existing state on load — only update button, not status text */
+      var list = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+      if (list.includes(handle)) {
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+      }
+
+      btn.addEventListener('click', function () {
+        var compareList = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+
+        if (!statusEl) return;
+
+        /* Already added — show already in list */
+        if (compareList.includes(handle)) {
+          statusEl.textContent = 'Added to list';
+          statusEl.style.color = '#2e7d32';
+          return;
+        }
+
+        /* Max 4 */
+        if (compareList.length >= 4) {
+          statusEl.textContent = 'List is full (4 max)';
+          statusEl.style.color = '#e22120';
+          return;
+        }
+
+        /* Add — show success first */
+        compareList.push(handle);
+        localStorage.setItem('bis_compare', JSON.stringify(compareList));
+
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+
+        statusEl.textContent = 'Added to Compare';
+        statusEl.style.color = '#2e7d32';
+
+        /* Notify compare bar */
+        window.dispatchEvent(new Event('compare:list:updated'));
+
+        /* Auto-clear status after 3s */
+        setTimeout(function () {
+          statusEl.textContent = '';
+        }, 3000);
+      });
+    });
+  })();
+</script>
+
+
+<style>
+  /* Product Card Scoped Styles */
+  .custom-product-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    padding: 16px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 260px;
+  }
+
+  /* Header - Stock & SKU */
+  .custom-product-card .product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .custom-product-card .stock-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+
+  .custom-product-card .stock-badge.in-stock {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .custom-product-card .stock-badge.out-of-stock {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+
+  .custom-product-card .stock-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .custom-product-card .product-sku {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  /* Product Image */
+  .custom-product-card .product-image-link {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .custom-product-card .product-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .custom-product-card .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+
+  .custom-product-card .product-image .secondary-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+
+  .custom-product-card:hover .product-image .secondary-image {
+    opacity: 1;
+  }
+
+  .custom-product-card .product-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+  }
+
+  /* Product Info */
+  .custom-product-card .product-info {
+    flex: 1;
+    margin-bottom: 14px;
+  }
+
+  .custom-product-card .product-vendor {
+    font-size: 11px;
+    color: #64748b;
+    margin: 0 0 6px 0;
+    font-weight: 500;
+  }
+
+  .custom-product-card .product-title-link {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .custom-product-card .product-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0 !important;
+    line-height: 1.3;
+    transition: color 0.3s ease;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .custom-product-card:hover .product-title {
+    color: #2563eb;
+  }
+
+  .custom-product-card .product-description {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+    margin: 0;
+    min-height: 54px
+  }
+
+  /* Footer - Price & Buttons */
+  .custom-product-card .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .custom-product-card .product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .custom-product-card .price-label {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  .custom-product-card .price-amount {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0D35A5;
+  }
+
+  .custom-product-card .compare-price {
+    font-size: 14px;
+    color: #94a3b8;
+    text-decoration: line-through;
+  }
+
+  /* Actions wrapper */
+  .custom-product-card .product-actions {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Status message — absolute above buttons */
+  .custom-product-card .product-compare-status {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    right: 0;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  /* Buttons row */
+  .custom-product-card .product-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .custom-product-card .product-form {
+    margin: 0;
+  }
+
+  /* Tooltip wrapper */
+  .custom-product-card .btn-tooltip-wrap {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e293b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 10;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid transparent;
+    border-top-color: #1e293b;
+  }
+
+  .custom-product-card .btn-tooltip-wrap:hover .btn-tooltip {
+    opacity: 1;
+  }
+
+  /* Shared icon button style */
+  .custom-product-card .btn-icon-action {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+  }
+
+  /* Add to Cart */
+  .custom-product-card .btn-icon-action.btn-add-to-cart {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:hover:not(:disabled) {
+    background: #1e40af;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.35);
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+  }
+
+  /* Compare */
+  .custom-product-card .btn-icon-action.btn-compare {
+    background: #ffffff;
+    color: #0D35A5;
+    border: 1.5px solid #0D35A5;
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare:hover {
+    background: #0D35A5;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.25);
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare.is-added {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .custom-product-card .product-footer {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+</style><div class="custom-product-card"><div class="product-header"><span class="stock-badge in-stock">
+        
+        IN STOCK
+      </span><span class="product-sku">DELL-P6524QT</span></div><a href="/products/dell-pro-65-plus-p6524qt-interactive-flat-panel-6453-lcd-350-cdm-4k-ultra-hd-black-touchscreen-dell-p6524qt" class="product-image-link">
+    <div class="product-image"><img
+          class="primary-image"
+          src="//buyitsolutions.com/cdn/shop/files/2k6qwIJi5U2idOE2tUEYXw.c-m.jpg?v=1777634132&width=600"
+          alt="DELL Pro 65 Plus P6524QT Interactive flat panel 64.53&quot; LCD 350 cd/m² 4K Ultra HD Black Touchscreen"
+          loading="lazy"
+        ><img
+            class="secondary-image"
+            src="//buyitsolutions.com/cdn/shop/files/9RSWg12IZUKgrcnI4Ro5BQ.c-m.jpg?v=1777634132&width=600"
+            alt="DELL Pro 65 Plus P6524QT Interactive flat panel 64.53&quot; LCD 350 cd/m² 4K Ultra HD Black Touchscreen"
+            loading="lazy"
+          ></div>
+  </a><div class="product-info"><p class="product-vendor">DELL</p><a href="/products/dell-pro-65-plus-p6524qt-interactive-flat-panel-6453-lcd-350-cdm-4k-ultra-hd-black-touchscreen-dell-p6524qt" class="product-title-link">
+      <h3 class="product-title">DELL Pro 65 Plus P6524QT Interactive flat panel 64.53" LCD 350 cd/m² 4K Ultra HD Black Touchscreen</h3>
+    </a><p class="product-description">DELL Pro 65 Plus P6524QT, Interactive flat panel, 64.53",...</p></div><div class="product-footer">
+    <div class="product-price">
+      <span class="price-label">Price</span>
+      <span class="price-amount">$3,362.35</span></div>
+
+    <div class="product-actions"><div
+        class="product-compare-status"
+        id="compare-status-dell_pro_65_plus_p6524qt_interactive_flat_panel_6453_lcd_350_cdm_4k_ultra_hd_black_touchscreen_dell_p6524qt"
+        aria-live="polite"
+      ></div>
+
+      <div class="product-buttons"><form method="post" action="/cart/add" class="product-form">
+          <input type="hidden" name="id" value="47482574274813">
+          <div class="btn-tooltip-wrap">
+            <button
+              type="submit"
+              class="btn-icon-action btn-add-to-cart"
+              aria-label="Add to cart"
+              
+            ><svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg></button>
+            <span class="btn-tooltip">Add to cart</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    document.querySelectorAll('.btn-compare[data-compare-handle]').forEach(function (btn) {
+      var handle = btn.dataset.compareHandle;
+      var statusId = btn.dataset.compareStatusId;
+      var statusEl = document.getElementById(statusId);
+
+      /* Reflect existing state on load — only update button, not status text */
+      var list = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+      if (list.includes(handle)) {
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+      }
+
+      btn.addEventListener('click', function () {
+        var compareList = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+
+        if (!statusEl) return;
+
+        /* Already added — show already in list */
+        if (compareList.includes(handle)) {
+          statusEl.textContent = 'Added to list';
+          statusEl.style.color = '#2e7d32';
+          return;
+        }
+
+        /* Max 4 */
+        if (compareList.length >= 4) {
+          statusEl.textContent = 'List is full (4 max)';
+          statusEl.style.color = '#e22120';
+          return;
+        }
+
+        /* Add — show success first */
+        compareList.push(handle);
+        localStorage.setItem('bis_compare', JSON.stringify(compareList));
+
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+
+        statusEl.textContent = 'Added to Compare';
+        statusEl.style.color = '#2e7d32';
+
+        /* Notify compare bar */
+        window.dispatchEvent(new Event('compare:list:updated'));
+
+        /* Auto-clear status after 3s */
+        setTimeout(function () {
+          statusEl.textContent = '';
+        }, 3000);
+      });
+    });
+  })();
+</script>
+
+
+<style>
+  /* Product Card Scoped Styles */
+  .custom-product-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    padding: 16px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 260px;
+  }
+
+  /* Header - Stock & SKU */
+  .custom-product-card .product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .custom-product-card .stock-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+
+  .custom-product-card .stock-badge.in-stock {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .custom-product-card .stock-badge.out-of-stock {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+
+  .custom-product-card .stock-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .custom-product-card .product-sku {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  /* Product Image */
+  .custom-product-card .product-image-link {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .custom-product-card .product-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .custom-product-card .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+
+  .custom-product-card .product-image .secondary-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+
+  .custom-product-card:hover .product-image .secondary-image {
+    opacity: 1;
+  }
+
+  .custom-product-card .product-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+  }
+
+  /* Product Info */
+  .custom-product-card .product-info {
+    flex: 1;
+    margin-bottom: 14px;
+  }
+
+  .custom-product-card .product-vendor {
+    font-size: 11px;
+    color: #64748b;
+    margin: 0 0 6px 0;
+    font-weight: 500;
+  }
+
+  .custom-product-card .product-title-link {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .custom-product-card .product-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0 !important;
+    line-height: 1.3;
+    transition: color 0.3s ease;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .custom-product-card:hover .product-title {
+    color: #2563eb;
+  }
+
+  .custom-product-card .product-description {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+    margin: 0;
+    min-height: 54px
+  }
+
+  /* Footer - Price & Buttons */
+  .custom-product-card .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .custom-product-card .product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .custom-product-card .price-label {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  .custom-product-card .price-amount {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0D35A5;
+  }
+
+  .custom-product-card .compare-price {
+    font-size: 14px;
+    color: #94a3b8;
+    text-decoration: line-through;
+  }
+
+  /* Actions wrapper */
+  .custom-product-card .product-actions {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Status message — absolute above buttons */
+  .custom-product-card .product-compare-status {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    right: 0;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  /* Buttons row */
+  .custom-product-card .product-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .custom-product-card .product-form {
+    margin: 0;
+  }
+
+  /* Tooltip wrapper */
+  .custom-product-card .btn-tooltip-wrap {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e293b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 10;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid transparent;
+    border-top-color: #1e293b;
+  }
+
+  .custom-product-card .btn-tooltip-wrap:hover .btn-tooltip {
+    opacity: 1;
+  }
+
+  /* Shared icon button style */
+  .custom-product-card .btn-icon-action {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+  }
+
+  /* Add to Cart */
+  .custom-product-card .btn-icon-action.btn-add-to-cart {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:hover:not(:disabled) {
+    background: #1e40af;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.35);
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+  }
+
+  /* Compare */
+  .custom-product-card .btn-icon-action.btn-compare {
+    background: #ffffff;
+    color: #0D35A5;
+    border: 1.5px solid #0D35A5;
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare:hover {
+    background: #0D35A5;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.25);
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare.is-added {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .custom-product-card .product-footer {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+</style><div class="custom-product-card"><div class="product-header"><span class="stock-badge in-stock">
+        
+        IN STOCK
+      </span><span class="product-sku">65UL3Q-E</span></div><a href="/products/lg-65ul3q-e-signage-display-digital-signage-flat-panel-65-led-wi-fi-350-cdm-4k-ultra-hd-black-webos-167-65ul3q-e" class="product-image-link">
+    <div class="product-image"><img
+          class="primary-image"
+          src="//buyitsolutions.com/cdn/shop/files/tE2I4PBw5Ua_2cc4YAQyUw.c-m.jpg?v=1777476949&width=600"
+          alt="LG 65UL3Q-E signage display Digital signage flat panel 65&quot; LED Wi-Fi 350 cd/m² 4K Ultra HD Black WebOS 16/7"
+          loading="lazy"
+        ><img
+            class="secondary-image"
+            src="//buyitsolutions.com/cdn/shop/files/z-oi6glYaEyQwvsAypCAXg.c-m.jpg?v=1777476948&width=600"
+            alt="LG 65UL3Q-E signage display Digital signage flat panel 65&quot; LED Wi-Fi 350 cd/m² 4K Ultra HD Black WebOS 16/7"
+            loading="lazy"
+          ></div>
+  </a><div class="product-info"><p class="product-vendor">LG</p><a href="/products/lg-65ul3q-e-signage-display-digital-signage-flat-panel-65-led-wi-fi-350-cdm-4k-ultra-hd-black-webos-167-65ul3q-e" class="product-title-link">
+      <h3 class="product-title">LG 65UL3Q-E signage display Digital signage flat panel 65" LED Wi-Fi 350 cd/m² 4K Ultra HD Black WebOS 16/7</h3>
+    </a><p class="product-description">65", 3840 × 2160 (UHD), 16:9, 60Hz, HDMI (3),...</p></div><div class="product-footer">
+    <div class="product-price">
+      <span class="price-label">Price</span>
+      <span class="price-amount">$715.39</span></div>
+
+    <div class="product-actions"><div
+        class="product-compare-status"
+        id="compare-status-lg_65ul3q_e_signage_display_digital_signage_flat_panel_65_led_wi_fi_350_cdm_4k_ultra_hd_black_webos_167_65ul3q_e"
+        aria-live="polite"
+      ></div>
+
+      <div class="product-buttons"><form method="post" action="/cart/add" class="product-form">
+          <input type="hidden" name="id" value="47476923105533">
+          <div class="btn-tooltip-wrap">
+            <button
+              type="submit"
+              class="btn-icon-action btn-add-to-cart"
+              aria-label="Add to cart"
+              
+            ><svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg></button>
+            <span class="btn-tooltip">Add to cart</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    document.querySelectorAll('.btn-compare[data-compare-handle]').forEach(function (btn) {
+      var handle = btn.dataset.compareHandle;
+      var statusId = btn.dataset.compareStatusId;
+      var statusEl = document.getElementById(statusId);
+
+      /* Reflect existing state on load — only update button, not status text */
+      var list = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+      if (list.includes(handle)) {
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+      }
+
+      btn.addEventListener('click', function () {
+        var compareList = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+
+        if (!statusEl) return;
+
+        /* Already added — show already in list */
+        if (compareList.includes(handle)) {
+          statusEl.textContent = 'Added to list';
+          statusEl.style.color = '#2e7d32';
+          return;
+        }
+
+        /* Max 4 */
+        if (compareList.length >= 4) {
+          statusEl.textContent = 'List is full (4 max)';
+          statusEl.style.color = '#e22120';
+          return;
+        }
+
+        /* Add — show success first */
+        compareList.push(handle);
+        localStorage.setItem('bis_compare', JSON.stringify(compareList));
+
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+
+        statusEl.textContent = 'Added to Compare';
+        statusEl.style.color = '#2e7d32';
+
+        /* Notify compare bar */
+        window.dispatchEvent(new Event('compare:list:updated'));
+
+        /* Auto-clear status after 3s */
+        setTimeout(function () {
+          statusEl.textContent = '';
+        }, 3000);
+      });
+    });
+  })();
+</script>
+
+
+<style>
+  /* Product Card Scoped Styles */
+  .custom-product-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    padding: 16px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 260px;
+  }
+
+  /* Header - Stock & SKU */
+  .custom-product-card .product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .custom-product-card .stock-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+
+  .custom-product-card .stock-badge.in-stock {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .custom-product-card .stock-badge.out-of-stock {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+
+  .custom-product-card .stock-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .custom-product-card .product-sku {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  /* Product Image */
+  .custom-product-card .product-image-link {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .custom-product-card .product-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .custom-product-card .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+
+  .custom-product-card .product-image .secondary-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+
+  .custom-product-card:hover .product-image .secondary-image {
+    opacity: 1;
+  }
+
+  .custom-product-card .product-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+  }
+
+  /* Product Info */
+  .custom-product-card .product-info {
+    flex: 1;
+    margin-bottom: 14px;
+  }
+
+  .custom-product-card .product-vendor {
+    font-size: 11px;
+    color: #64748b;
+    margin: 0 0 6px 0;
+    font-weight: 500;
+  }
+
+  .custom-product-card .product-title-link {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .custom-product-card .product-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0 !important;
+    line-height: 1.3;
+    transition: color 0.3s ease;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .custom-product-card:hover .product-title {
+    color: #2563eb;
+  }
+
+  .custom-product-card .product-description {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+    margin: 0;
+    min-height: 54px
+  }
+
+  /* Footer - Price & Buttons */
+  .custom-product-card .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .custom-product-card .product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .custom-product-card .price-label {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  .custom-product-card .price-amount {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0D35A5;
+  }
+
+  .custom-product-card .compare-price {
+    font-size: 14px;
+    color: #94a3b8;
+    text-decoration: line-through;
+  }
+
+  /* Actions wrapper */
+  .custom-product-card .product-actions {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Status message — absolute above buttons */
+  .custom-product-card .product-compare-status {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    right: 0;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  /* Buttons row */
+  .custom-product-card .product-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .custom-product-card .product-form {
+    margin: 0;
+  }
+
+  /* Tooltip wrapper */
+  .custom-product-card .btn-tooltip-wrap {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e293b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 10;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid transparent;
+    border-top-color: #1e293b;
+  }
+
+  .custom-product-card .btn-tooltip-wrap:hover .btn-tooltip {
+    opacity: 1;
+  }
+
+  /* Shared icon button style */
+  .custom-product-card .btn-icon-action {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+  }
+
+  /* Add to Cart */
+  .custom-product-card .btn-icon-action.btn-add-to-cart {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:hover:not(:disabled) {
+    background: #1e40af;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.35);
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+  }
+
+  /* Compare */
+  .custom-product-card .btn-icon-action.btn-compare {
+    background: #ffffff;
+    color: #0D35A5;
+    border: 1.5px solid #0D35A5;
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare:hover {
+    background: #0D35A5;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.25);
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare.is-added {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .custom-product-card .product-footer {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+</style><div class="custom-product-card"><div class="product-header"><span class="stock-badge in-stock">
+        
+        IN STOCK
+      </span><span class="product-sku">84C17AA#ABA</span></div><a href="/products/hp-poly-ccx-600-business-media-phone-with-open-sip-with-power-supply-84c17aaaba" class="product-image-link">
+    <div class="product-image"><img
+          class="primary-image"
+          src="//buyitsolutions.com/cdn/shop/files/TBgDfw8KzU-bt11WXQ1rpw.c-m_38581d87-ca5a-4804-b589-36690d964e44.jpg?v=1795264425&width=600"
+          alt="HP Poly CCX 600 Business Media Phone with Open SIP with Power Supply"
+          loading="lazy"
+        ><img
+            class="secondary-image"
+            src="//buyitsolutions.com/cdn/shop/files/Og-Id6x3yk2a8mK3S-4DSA.c-m_33aeb66c-d54b-4fa5-8748-eb7e1492c39d.jpg?v=1795264425&width=600"
+            alt="HP Poly CCX 600 Business Media Phone with Open SIP with Power Supply"
+            loading="lazy"
+          ></div>
+  </a><div class="product-info"><p class="product-vendor">HP</p><a href="/products/hp-poly-ccx-600-business-media-phone-with-open-sip-with-power-supply-84c17aaaba" class="product-title-link">
+      <h3 class="product-title">HP Poly CCX 600 Business Media Phone with Open SIP with Power Supply</h3>
+    </a><p class="product-description">HP Poly CCX 600 Business Media Phone with Open...</p></div><div class="product-footer">
+    <div class="product-price">
+      <span class="price-label">Price</span>
+      <span class="price-amount">$628.62</span></div>
+
+    <div class="product-actions"><div
+        class="product-compare-status"
+        id="compare-status-hp_poly_ccx_600_business_media_phone_with_open_sip_with_power_supply_84c17aaaba"
+        aria-live="polite"
+      ></div>
+
+      <div class="product-buttons"><form method="post" action="/cart/add" class="product-form">
+          <input type="hidden" name="id" value="72003326574845">
+          <div class="btn-tooltip-wrap">
+            <button
+              type="submit"
+              class="btn-icon-action btn-add-to-cart"
+              aria-label="Add to cart"
+              
+            ><svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg></button>
+            <span class="btn-tooltip">Add to cart</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    document.querySelectorAll('.btn-compare[data-compare-handle]').forEach(function (btn) {
+      var handle = btn.dataset.compareHandle;
+      var statusId = btn.dataset.compareStatusId;
+      var statusEl = document.getElementById(statusId);
+
+      /* Reflect existing state on load — only update button, not status text */
+      var list = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+      if (list.includes(handle)) {
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+      }
+
+      btn.addEventListener('click', function () {
+        var compareList = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+
+        if (!statusEl) return;
+
+        /* Already added — show already in list */
+        if (compareList.includes(handle)) {
+          statusEl.textContent = 'Added to list';
+          statusEl.style.color = '#2e7d32';
+          return;
+        }
+
+        /* Max 4 */
+        if (compareList.length >= 4) {
+          statusEl.textContent = 'List is full (4 max)';
+          statusEl.style.color = '#e22120';
+          return;
+        }
+
+        /* Add — show success first */
+        compareList.push(handle);
+        localStorage.setItem('bis_compare', JSON.stringify(compareList));
+
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+
+        statusEl.textContent = 'Added to Compare';
+        statusEl.style.color = '#2e7d32';
+
+        /* Notify compare bar */
+        window.dispatchEvent(new Event('compare:list:updated'));
+
+        /* Auto-clear status after 3s */
+        setTimeout(function () {
+          statusEl.textContent = '';
+        }, 3000);
+      });
+    });
+  })();
+</script>
+
+
+<style>
+  /* Product Card Scoped Styles */
+  .custom-product-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    padding: 16px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 260px;
+  }
+
+  /* Header - Stock & SKU */
+  .custom-product-card .product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .custom-product-card .stock-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 8px;
+    border-radius: 6px;
+  }
+
+  .custom-product-card .stock-badge.in-stock {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .custom-product-card .stock-badge.out-of-stock {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+
+  .custom-product-card .stock-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .custom-product-card .product-sku {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  /* Product Image */
+  .custom-product-card .product-image-link {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .custom-product-card .product-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .custom-product-card .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+
+  .custom-product-card .product-image .secondary-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+
+  .custom-product-card:hover .product-image .secondary-image {
+    opacity: 1;
+  }
+
+  .custom-product-card .product-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+  }
+
+  /* Product Info */
+  .custom-product-card .product-info {
+    flex: 1;
+    margin-bottom: 14px;
+  }
+
+  .custom-product-card .product-vendor {
+    font-size: 11px;
+    color: #64748b;
+    margin: 0 0 6px 0;
+    font-weight: 500;
+  }
+
+  .custom-product-card .product-title-link {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .custom-product-card .product-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0 !important;
+    line-height: 1.3;
+    transition: color 0.3s ease;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .custom-product-card:hover .product-title {
+    color: #2563eb;
+  }
+
+  .custom-product-card .product-description {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+    margin: 0;
+    min-height: 54px
+  }
+
+  /* Footer - Price & Buttons */
+  .custom-product-card .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .custom-product-card .product-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+
+  .custom-product-card .price-label {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+  }
+
+  .custom-product-card .price-amount {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0D35A5;
+  }
+
+  .custom-product-card .compare-price {
+    font-size: 14px;
+    color: #94a3b8;
+    text-decoration: line-through;
+  }
+
+  /* Actions wrapper */
+  .custom-product-card .product-actions {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Status message — absolute above buttons */
+  .custom-product-card .product-compare-status {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    right: 0;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  /* Buttons row */
+  .custom-product-card .product-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .custom-product-card .product-form {
+    margin: 0;
+  }
+
+  /* Tooltip wrapper */
+  .custom-product-card .btn-tooltip-wrap {
+    position: relative;
+    display: inline-flex;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1e293b;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 10;
+  }
+
+  .custom-product-card .btn-tooltip-wrap .btn-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 4px solid transparent;
+    border-top-color: #1e293b;
+  }
+
+  .custom-product-card .btn-tooltip-wrap:hover .btn-tooltip {
+    opacity: 1;
+  }
+
+  /* Shared icon button style */
+  .custom-product-card .btn-icon-action {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    flex-shrink: 0;
+  }
+
+  /* Add to Cart */
+  .custom-product-card .btn-icon-action.btn-add-to-cart {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:hover:not(:disabled) {
+    background: #1e40af;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.35);
+  }
+
+  .custom-product-card .btn-icon-action.btn-add-to-cart:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+  }
+
+  /* Compare */
+  .custom-product-card .btn-icon-action.btn-compare {
+    background: #ffffff;
+    color: #0D35A5;
+    border: 1.5px solid #0D35A5;
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare:hover {
+    background: #0D35A5;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(13, 53, 165, 0.25);
+  }
+
+  .custom-product-card .btn-icon-action.btn-compare.is-added {
+    background: #0D35A5;
+    color: #ffffff;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .custom-product-card .product-footer {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+</style><div class="custom-product-card"><div class="product-header"><span class="stock-badge in-stock">
+        
+        IN STOCK
+      </span><span class="product-sku">QSFP-100G-LR-SCW29AO</span></div><a href="/products/addon-networks-qsfp-100g-lr-s-cw29-ao-network-transceiver-module-fiber-optic-100000-mbits-qsfp28-1290-nm-qsfp-100g-lr-scw29ao" class="product-image-link">
+    <div class="product-image"><img
+          class="primary-image"
+          src="//buyitsolutions.com/cdn/shop/files/bNEpX_NVIE6f--YJWn4Rkg.c-m.jpg?v=1795264430&width=600"
+          alt="AddOn Networks QSFP-100G-LR-S-CW29-AO network transceiver module Fiber optic 100000 Mbit/s QSFP28 1290 nm"
+          loading="lazy"
+        ><img
+            class="secondary-image"
+            src="//buyitsolutions.com/cdn/shop/files/iSJXClL8UUa0AZsMqkBOIg.c-m.jpg?v=1795264430&width=600"
+            alt="AddOn Networks QSFP-100G-LR-S-CW29-AO network transceiver module Fiber optic 100000 Mbit/s QSFP28 1290 nm"
+            loading="lazy"
+          ></div>
+  </a><div class="product-info"><p class="product-vendor">AddOn Networks</p><a href="/products/addon-networks-qsfp-100g-lr-s-cw29-ao-network-transceiver-module-fiber-optic-100000-mbits-qsfp28-1290-nm-qsfp-100g-lr-scw29ao" class="product-title-link">
+      <h3 class="product-title">AddOn Networks QSFP-100G-LR-S-CW29-AO network transceiver module Fiber optic 100000 Mbit/s QSFP28 1290 nm</h3>
+    </a><p class="product-description">Cisco QSFP-100G-LR-S-CW29 Compatible TAA Compliant 100GBase-CWDM QSFP28 Single Lambda...</p></div><div class="product-footer">
+    <div class="product-price">
+      <span class="price-label">Price</span>
+      <span class="price-amount">$1,613.88</span></div>
+
+    <div class="product-actions"><div
+        class="product-compare-status"
+        id="compare-status-addon_networks_qsfp_100g_lr_s_cw29_ao_network_transceiver_module_fiber_optic_100000_mbits_qsfp28_1290_nm_qsfp_100g_lr_scw29ao"
+        aria-live="polite"
+      ></div>
+
+      <div class="product-buttons"><form method="post" action="/cart/add" class="product-form">
+          <input type="hidden" name="id" value="72003330867453">
+          <div class="btn-tooltip-wrap">
+            <button
+              type="submit"
+              class="btn-icon-action btn-add-to-cart"
+              aria-label="Add to cart"
+              
+            ><svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg></button>
+            <span class="btn-tooltip">Add to cart</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    document.querySelectorAll('.btn-compare[data-compare-handle]').forEach(function (btn) {
+      var handle = btn.dataset.compareHandle;
+      var statusId = btn.dataset.compareStatusId;
+      var statusEl = document.getElementById(statusId);
+
+      /* Reflect existing state on load — only update button, not status text */
+      var list = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+      if (list.includes(handle)) {
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+      }
+
+      btn.addEventListener('click', function () {
+        var compareList = JSON.parse(localStorage.getItem('bis_compare') || '[]');
+
+        if (!statusEl) return;
+
+        /* Already added — show already in list */
+        if (compareList.includes(handle)) {
+          statusEl.textContent = 'Added to list';
+          statusEl.style.color = '#2e7d32';
+          return;
+        }
+
+        /* Max 4 */
+        if (compareList.length >= 4) {
+          statusEl.textContent = 'List is full (4 max)';
+          statusEl.style.color = '#e22120';
+          return;
+        }
+
+        /* Add — show success first */
+        compareList.push(handle);
+        localStorage.setItem('bis_compare', JSON.stringify(compareList));
+
+        btn.classList.add('is-added');
+        btn.setAttribute('aria-label', 'Already in compare list');
+
+        statusEl.textContent = 'Added to Compare';
+        statusEl.style.color = '#2e7d32';
+
+        /* Notify compare bar */
+        window.dispatchEvent(new Event('compare:list:updated'));
+
+        /* Auto-clear status after 3s */
+        setTimeout(function () {
+          statusEl.textContent = '';
+        }, 3000);
+      });
+    });
+  })();
+</script>
+</div></div>
+</section>
+
+<style>
+  /* Section Container */
+  .products-section {
+    background: #ffffff;
+    padding: 80px 0 80px 0;
+  }
+
+  .products-section .products-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Section Header */
+  .products-section .products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+    gap: 20px;
+  }
+
+  .products-section .header-left {
+    flex: 1;
+  }
+
+  .products-section .products-top-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0d35a5;
+    margin: 0 0 12px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .products-section .products-heading {
+    font-size: 36px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0;
+    line-height: 1.2;
+  }
+
+  /* View All Button */
+  .products-section .btn-view-all {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #0d35a5;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    transition: all 0.3s ease;
+  }
+
+  .products-section .btn-view-all:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  }
+
+  .products-section .btn-view-all svg {
+    transition: transform 0.3s ease;
+  }
+
+  .products-section .btn-view-all:hover svg {
+    transform: translateX(4px);
+  }
+
+  /* Products Grid */
+  .products-section .products-grid {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 #f1f5f9;
+    padding-bottom: 20px;
+  }
+
+  .products-section .products-grid::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  .products-section .products-grid::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 4px;
+  }
+
+  .products-section .products-grid::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+  }
+
+  .products-section .products-grid::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+
+  .products-section .products-grid > * {
+    flex: 0 0 calc((100% - (20px * 4)) / 5);
+    max-width: calc((100% - (20px * 4)) / 5);
+  }
+
+  /* Empty State */
+  .products-section .products-empty {
+    text-align: center;
+    padding: 80px 20px;
+    color: #94a3b8;
+  }
+
+  .products-section .products-empty svg {
+    margin-bottom: 20px;
+  }
+
+  .products-section .empty-message {
+    font-size: 16px;
+    margin: 0;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .products-section .products-grid > * {
+      flex: 0 0 calc((100% - (20px * 2)) / 3);
+      max-width: calc((100% - (20px * 2)) / 3);
+    }
+
+    .products-section .products-header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .products-section .products-grid > * {
+      flex: 0 0 calc((100% - 20px) / 2);
+      max-width: calc((100% - 20px) / 2);
+      min-width: 240px;
+    }
+
+    .products-section .products-heading {
+      font-size: calc(36px * 0.7);
+    }
+
+    .products-section .btn-view-all {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .products-section .products-grid > * {
+      flex: 0 0 calc(100% - 40px);
+      max-width: calc(100% - 40px);
+      min-width: 260px;
+    }
+  }
+</style>
+
+
+<style> #shopify-section-template--34414558380285__products_collection_section_r4RRaK .custom-product-card .product-image img {object-fit: contain !important;} </style></div>

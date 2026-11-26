@@ -1,0 +1,298 @@
+<div id="shopify-section-sections--34414553268477__footer_utilities_BYXjNG" class="shopify-section shopify-section-group-footer-group footer-utilities">
+
+<div class="section-background color-scheme-4"></div>
+<div
+  class="section section--page-width color-scheme-4"
+  
+>
+  <div
+    class="utilities spacing-style"
+    style="--padding-block-start: 0px;--padding-block-end: 10px; --border-width: 0px; --gap: 24px;"
+    data-testid="footer-utilities"
+  >
+    
+
+<div
+  class="
+    footer-utilities__group-copyright
+    custom-typography
+    footer-utilities__text
+    custom-font-size
+  "
+  style="
+--color: ;--font-size: 0.75rem;      --font-weight: ;--font-family: ;    --text-transform: none;    --text-wrap: ;          --line-height: var(--line-height--body-);        --letter-spacing: var(--letter-spacing--body-);"
+  
+>
+  <span class="footer-utilities__text">
+    &copy; 2026
+    <a href="/" title="">Buy IT Solutions Inc.</a></span>
+</div>
+
+
+
+
+  <anchored-popover-component
+    class="footer-utilities__policy-list footer-utilities__text"
+    data-hover-triggered="true"
+  >
+    <button
+      class="policy-list-trigger button-unstyled"
+      popovertarget="terms-policies-popover"
+      popovertargetaction="toggle"
+      ref="trigger"
+      style="
+--color: ;--font-size: 0.75rem;      --font-weight: ;--font-family: ;    --text-transform: none;    --text-wrap: ;          --line-height: var(--line-height--body-);        --letter-spacing: var(--letter-spacing--body-);"
+      
+    >
+      Terms and Policies
+    </button>
+    <div
+      class="terms-policies-popover color-scheme-1"
+      id="terms-policies-popover"
+      popover="auto"
+      ref="popover"
+    >
+      <ul
+        class="
+          policy_list list-unstyled
+          custom-typography
+          custom-font-size
+        "
+      ><li>
+              <a
+                href="/policies/privacy-policy"
+                class="footer-utilities__text"
+              >Privacy policy</a>
+            </li><li>
+              <a
+                href="/policies/contact-information"
+                class="footer-utilities__text"
+              >Contact information</a>
+            </li><li>
+              <a
+                href="/policies/refund-policy"
+                class="footer-utilities__text"
+              >Refund policy</a>
+            </li><li>
+              <a
+                href="/policies/terms-of-service"
+                class="footer-utilities__text"
+              >Terms of service</a>
+            </li><li>
+              <a
+                href="/policies/shipping-policy"
+                class="footer-utilities__text"
+              >Shipping policy</a>
+            </li></ul>
+    </div>
+  </anchored-popover-component>
+
+
+
+
+
+
+  </div>
+</div>
+
+
+
+
+</div>
+<!-- END sections: footer-group -->
+
+    <script
+  src="//buyitsolutions.com/cdn/shop/t/15/assets/dialog.js?v=122984339961420548111788969140"
+  type="module"
+></script>
+
+<dialog-component
+  id="search-modal"
+  class="search-modal"
+  
+>
+  <dialog
+    ref="dialog"
+    on:click="/closeDialogOnClickOutside"
+    on:keydown="/closeDialogOnEscapePress"
+    class="search-modal__content dialog-modal"
+    scroll-lock
+    aria-labelledby="search-modal-heading"
+  >
+    <h2
+      id="search-modal-heading"
+      class="visually-hidden"
+    >
+      Search
+    </h2>
+    <script
+  src="//buyitsolutions.com/cdn/shop/t/15/assets/predictive-search.js?v=53445493388242646041788969140"
+  type="module"
+  fetchpriority="low"
+></script>
+
+<predictive-search-component
+  class="predictive-search color-scheme-1"
+  style="--product-corner-radius: 0px; --card-corner-radius: 4px;"
+  data-section-id="predictive-search"
+  data-testid="search-component--modal"
+  role="search"
+  aria-label="Search"
+>
+  <form
+    action="/search"
+    method="get"
+    role="search"
+    class="predictive-search-form"
+    ref="form"
+    on:keydown="/onSearchKeyDown"
+  >
+    <div
+      class="predictive-search-form__header"
+    >
+      <div class="predictive-search-form__header-inner">
+        <label
+          for="cmdk-input"
+          class="visually-hidden"
+        >Search</label>
+        <input
+          class="search-input"
+          id="cmdk-input"
+          type="search"
+          name="q"
+          role="combobox"
+          aria-expanded="false"
+          aria-owns="predictive-search-results"
+          aria-controls="predictive-search-results"
+          aria-haspopup="listbox"
+          aria-autocomplete="list"
+          autocomplete="off"
+          placeholder="Search"
+          ref="searchInput"
+          on:input="/search"
+          on:keydown="/onSearchKeyDown"
+        >
+        <input
+          name="options[prefix]"
+          type="hidden"
+          value="last"
+        >
+        <span class="svg-wrapper predictive-search__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="4.75" stroke="currentColor" stroke-width="var(--icon-stroke-width)"/><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="var(--icon-stroke-width)" d="m12.5 12.5 3.25 3.25"/></svg>
+
+        </span>
+        <button
+          type="button"
+          class="button-unstyled predictive-search__reset-button"
+          ref="resetButton"
+          hidden
+          on:click="/resetSearch"
+        >
+          Clear
+        </button>
+      </div>
+      <button
+        type="button"
+        class="button predictive-search__close-modal-button"
+        aria-label="Close dialog"
+        on:click="dialog-component/closeDialog"
+        ref="closeModalButton"
+      >
+        <span class="svg-wrapper">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12 2L2 12" stroke="currentColor" stroke-width="var(--icon-stroke-width)" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 12L2 2" stroke="currentColor" stroke-width="var(--icon-stroke-width)" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+        </span>
+      </button>
+    </div>
+
+    <div class="predictive-search-form__content-wrapper">
+      <div
+        class="predictive-search-form__content"
+        tabindex="-1"
+        ref="predictiveSearchResults"
+        on:click="/handleModalClick"
+      >
+        
+
+<div
+  id="predictive-search-results"
+  class="predictive-search-dropdown"
+  role="listbox"
+  aria-expanded="true"
+  style="--color-shadow: rgb(var(--color-foreground-rgb) / 0.1);"
+>
+  
+</div>
+
+      </div>
+
+      <div class="predictive-search-form__footer">
+        <button
+          class="button button-primary predictive-search__search-button"
+          ref="viewAllButton"
+        >
+          View all
+        </button>
+      </div>
+    </div>
+  </form>
+</predictive-search-component>
+
+
+
+  </dialog>
+</dialog-component>
+
+
+
+
+    
+      <quick-add-dialog id="quick-add-dialog">
+  <dialog
+    class="quick-add-modal dialog-modal color-scheme-1"
+    ref="dialog"
+    scroll-lock
+  >
+    <button
+      ref="closeButton"
+      on:click="/closeDialog"
+      class="button button-unstyled close-button quick-add-modal__close"
+      aria-label="Close dialog"
+    ><svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12 2L2 12" stroke="currentColor" stroke-width="var(--icon-stroke-width)" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 12L2 2" stroke="currentColor" stroke-width="var(--icon-stroke-width)" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</button>
+    <div
+      id="quick-add-modal-content"
+      class="quick-add-modal__content"
+    ></div>
+  </dialog>
+</quick-add-dialog>
+
+
+
+    
+
+    
+<style>  </style>
+<!-- Failed to render app block "13361846657736493824": app block path "shopify://apps/optis-form-builder/blocks/config-header/019f88c5-242b-7665-85ce-c8d81145a3ae" does not exist --><div id="shopify-block-AVDU0alR1U1pVQnVaZ__9365423049038898845" class="shopify-block shopify-app-block">
+<script type="text/javascript">
+window.Tawk_API = window.Tawk_API || {};
+window.Tawk_API.onTranscriptRequest = function (email) {
+	window.Tawk_API.setAttributes({
+		email: email
+	});
+};
+</script>
+
+<script type="text/javascript" async="async" src="https://embed.tawk.to/widget-script/69209957a20f49195f47312d/1jajldvmt"></script>
+
+
+
+</div><script src="https://cdn.shopify.com/storefront/standard-actions.js" type="module" data-source-attribution="shopify.standard_actions"></script>
+</body>
+</html>

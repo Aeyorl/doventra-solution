@@ -1,0 +1,809 @@
+<div id="shopify-section-template--34414558380285__bom_form_section_eVeFmq" class="shopify-section">
+
+<style>
+  /* Section Container */
+  .contact-form-section {
+    background-color: #0a1929;
+    padding: 80px 0 80px 0;
+  }
+
+  .contact-form-section .contact-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .contact-form-section .contact-wrapper {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+  }
+
+  /* Left Content */
+  .contact-form-section .contact-left {
+    flex: 1;
+    min-width: 0;
+    position: sticky;
+    top: 20px;
+  }
+
+  .contact-form-section .contact-top-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #f4ea3a;
+    margin: 0 0 16px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 2px 12px;
+    border-radius: 25px;
+    width: max-content;
+    border: 1px solid #0D35A5;
+  }
+
+  .contact-form-section .contact-heading {
+    font-size: 36px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 20px 0;
+    line-height: 1.2;
+  }
+
+  .contact-form-section .contact-description {
+    font-size: 16px;
+    font-weight: 400;
+    color: #94a3b8;
+    margin: 0 0 30px 0;
+    line-height: 1.6;
+  }
+
+  /* Features List */
+  .contact-form-section .contact-features {
+    margin-bottom: 40px;
+  }
+
+  .contact-form-section .feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .contact-form-section .feature-icon {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+  }
+
+  .contact-form-section .feature-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .contact-form-section .feature-icon-default {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    color: #f4ea3a;
+  }
+
+  .contact-form-section .feature-text {
+    font-size: 15px;
+    color: #e2e8f0;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* Phone Button */
+  .contact-form-section .contact-phone {
+    display: inline-block;
+    background: #f4ea3a;
+    color: #0a1929;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    transition: all 0.3s ease;
+  }
+
+
+  /* Right Form */
+  .contact-form-section .contact-right {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .contact-form-section .contact-form-wrapper {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: ;
+  }
+
+  /* Form Header */
+  .contact-form-section .form-header {
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .contact-form-section .form-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+  }
+
+  .contact-form-section .form-badge {
+    background: #d1fae5;
+    color: #059669;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  /* Step Indicator */
+  .contact-form-section .step-indicator {
+    display: flex;
+    align-items: center;
+    margin-bottom: 32px;
+    gap: 0;
+  }
+
+  .contact-form-section .step {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 0 0 auto;
+  }
+
+  .contact-form-section .step-number {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #e2e8f0;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+
+  .contact-form-section .step.active .step-number {
+    background: #F4EA3A;
+    color: #000000;
+  }
+
+  .contact-form-section .step.completed .step-number {
+    background: #10b981;
+    color: #ffffff;
+  }
+
+  .contact-form-section .step.completed .step-number::before {
+    content: "✓";
+    font-size: 16px;
+  }
+
+  .contact-form-section .step-label {
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+
+  .contact-form-section .step.active .step-label {
+    color: #1e293b;
+  }
+
+  .contact-form-section .step.completed .step-label {
+    color: #1e293b;
+  }
+
+  .contact-form-section .step-progress {
+    flex: 1;
+    height: 3px;
+    background: #e2e8f0;
+    margin: 0 16px;
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .contact-form-section .progress-bar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 0%;
+    background: #fb923c;
+    transition: width 0.4s ease;
+  }
+
+  .contact-form-section .step-indicator.step-2-active .progress-bar {
+    width: 100%;
+  }
+
+  /* Multi-step Form */
+  .contact-form-section .form-step {
+    transition: opacity 0.3s ease;
+  }
+
+  /* Quote Type Options */
+  .contact-form-section .quote-type-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .contact-form-section .quote-option {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .contact-form-section .quote-option input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .contact-form-section .option-content {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    background: #ffffff;
+    transition: all 0.3s ease;
+  }
+
+  .contact-form-section .quote-option:hover .option-content {
+    border-color: #fb923c;
+  }
+
+  .contact-form-section .quote-option.active .option-content {
+    border-color: #fb923c;
+    background: #fff7ed;
+  }
+
+  .contact-form-section .option-title {
+    font-weight: 600;
+    font-size: 15px;
+    color: #1e293b;
+    margin-bottom: 4px;
+  }
+
+  .contact-form-section .option-desc {
+    font-size: 13px;
+    color: #64748b;
+  }
+
+  /* Item Rows */
+  .contact-form-section #items-container {
+    margin: 24px 0 16px 0;
+  }
+
+  .contact-form-section .item-row {
+    display: grid;
+    grid-template-columns: 1.5fr 2fr 0.8fr 40px;
+    gap: 12px;
+    margin-bottom: 12px;
+    align-items: end;
+  }
+
+  .contact-form-section .form-group-qty {
+    min-width: 0;
+  }
+
+  .contact-form-section .btn-remove-item {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    border-radius: 6px;
+    font-size: 20px;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+  }
+
+  .contact-form-section .btn-remove-item:hover {
+    background: #fee2e2;
+    border-color: #fca5a5;
+    color: #dc2626;
+  }
+
+  .contact-form-section .btn-add-item {
+    background: none;
+    border: none;
+    color: #2563eb;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 8px 0;
+    margin-bottom: 20px;
+    transition: color 0.3s ease;
+  }
+
+  .contact-form-section .btn-add-item:hover {
+    color: #1e40af;
+  }
+
+  /* Optional Label */
+  .contact-form-section .optional {
+    font-weight: 400;
+    color: #94a3b8;
+  }
+
+  /* Form Fields */
+  .contact-form-section .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .contact-form-section .form-group {
+    margin-bottom: 12px;
+  }
+
+  .contact-form-section .form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 5px;
+  }
+
+  .contact-form-section .form-group input,
+  .contact-form-section .form-group textarea {
+    width: 100%;
+    padding: 9px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13px;
+    background: #ffffff;
+    color: #1e293b;
+    transition: border-color 0.3s ease;
+  }
+
+  .contact-form-section .form-group input:focus,
+  .contact-form-section .form-group textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+  }
+
+  .contact-form-section .form-group textarea {
+    resize: vertical;
+    font-family: inherit;
+  }
+
+  /* Submit Button */
+  .contact-form-section .btn-next {
+    width: 100%;
+    background: #f4ea3a;
+    color: #0a1929;
+    padding: 16px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 16px;
+  }
+
+  .contact-form-section .btn-next:hover {
+    background: #f4ea3a;
+  }
+
+  .contact-form-section .form-submit {
+    width: 100%;
+    background: #f4ea3a;
+    color: #0a1929;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 12px;
+  }
+
+  .contact-form-section .form-submit:hover {
+    background: #f4ea3a;
+    transform: translateY(-2px);
+  }
+
+  /* Form Actions */
+  .contact-form-section .form-actions {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .contact-form-section .btn-back {
+    padding: 16px 32px;
+    background: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .contact-form-section .btn-back:hover {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+  }
+
+  /* Form Footer */
+  .contact-form-section .form-footer {
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  .contact-form-section .form-footer a {
+    color: #1e293b;
+    font-weight: 600;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+  }
+
+  /* Form Messages */
+  .contact-form-section .form-success-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.98);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    z-index: 10;
+    animation: fadeIn 0.4s ease;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .contact-form-section .success-content {
+    text-align: center;
+    padding: 40px;
+    max-width: 500px;
+  }
+
+  .contact-form-section .success-icon {
+     margin: 0 auto 24px;
+    justify-content: center;
+    display: flex;
+    animation: scaleIn 0.5s ease;
+  }
+
+  @keyframes scaleIn {
+    from {
+      transform: scale(0);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+
+  .contact-form-section .success-content h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 16px 0;
+  }
+
+  .contact-form-section .success-content p {
+    font-size: 16px;
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0 0 12px 0;
+  }
+
+  .contact-form-section .success-email {
+    font-size: 14px;
+    color: #10b981;
+    font-weight: 600;
+  }
+
+  .contact-form-section .form-success {
+    padding: 16px;
+    background: #d1fae5;
+    color: #065f46;
+    border-radius: 6px;
+    margin-bottom: 20px;
+  }
+
+  .contact-form-section .form-success p {
+    margin: 0;
+  }
+
+  .contact-form-section .contact-form-wrapper {
+    position: relative;
+  }
+
+  .contact-form-section .form-errors {
+    padding: 16px;
+    background: #fee2e2;
+    color: #991b1b;
+    border-radius: 6px;
+    margin-bottom: 20px;
+  }
+
+  .contact-form-section .form-errors p {
+    margin: 0 0 8px 0;
+    font-weight: 600;
+  }
+
+  .contact-form-section .form-errors ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  /* Responsive */
+  @media (max-width: 968px) {
+    .contact-form-section .contact-wrapper {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact-form-section .form-row {
+      grid-template-columns: 1fr;
+    }
+
+    .contact-form-section .quote-type-options {
+      grid-template-columns: 1fr;
+    }
+
+    .contact-form-section .item-row {
+      grid-template-columns: 1fr;
+    }
+
+    .contact-form-section .btn-remove-item {
+      position: absolute;
+      right: 10px;
+      top: 10px;
+    }
+
+    .contact-form-section .step-indicator {
+      font-size: 13px;
+    }
+
+    .contact-form-section .step-label {
+      display: none;
+    }
+
+    .contact-form-section .form-actions {
+      flex-direction: column;
+    }
+
+    .contact-form-section .btn-back {
+      order: 2;
+    }
+      .contact-form-section .contact-heading {
+    font-size: 28px;
+  }
+    .contact-form-section {
+    padding: 30px 0 30px 0;
+  }
+    .contact-form-section .contact-left {
+    position: unset;
+    top: unset;
+  }
+
+
+  }
+</style>
+
+<section class="contact-form-section" id="hardware">
+  <div class="contact-container">
+    <div class="contact-wrapper"><div class="contact-left"><p class="contact-top-label">Enterprise IT Procurement Made Simple</p><h2 class="contact-heading">Refreshing employee devices or building your next data center?</h2><p class="contact-description">Skip manual product searches. Submit your Bill of Materials (BOM), manufacturer part numbers, or hardware requirements and receive a customized enterprise quote from our specialists.</p><div class="contact-features"><div class="feature-item" ><div class="feature-icon">
+                    <img
+                      src="//buyitsolutions.com/cdn/shop/files/Group_21.svg?v=1790965928&width=50"
+                      alt=""
+                      loading="lazy"
+                    >
+                  </div><p class="feature-text">Multi-vendor enterprise hardware sourcing from Dell, HPE, Lenovo, and leading technology brands</p>
+              </div><div class="feature-item" ><div class="feature-icon">
+                    <img
+                      src="//buyitsolutions.com/cdn/shop/files/Group_21.svg?v=1790965928&width=50"
+                      alt=""
+                      loading="lazy"
+                    >
+                  </div><p class="feature-text">Deployment-ready services including pre-imaging, BIOS configuration, and asset tagging</p>
+              </div><div class="feature-item" ><div class="feature-icon">
+                    <img
+                      src="//buyitsolutions.com/cdn/shop/files/Group_21.svg?v=1790965928&width=50"
+                      alt=""
+                      loading="lazy"
+                    >
+                  </div><p class="feature-text">Flexible enterprise purchasing options with approved account terms and payment coordination</p>
+              </div><div class="feature-item" ><div class="feature-icon">
+                    <img
+                      src="//buyitsolutions.com/cdn/shop/files/Group_21.svg?v=1790965928&width=50"
+                      alt=""
+                      loading="lazy"
+                    >
+                  </div><p class="feature-text">Multi-location delivery support for offices, campuses, and data centers</p>
+              </div></div><a href="tel:+13159304535" class="contact-phone">
+            (315) 930-4535
+          </a></div><div class="contact-right">
+        <div class="contact-form-wrapper">
+          <div class="form-header">
+            <h3 class="form-title">Request a quote</h3>
+          </div>
+
+          <form method="post" action="/contact#contact_form" id="contact_form" accept-charset="UTF-8" class="contact-form multi-step-form"><input type="hidden" name="form_type" value="contact" /><input type="hidden" name="utf8" value="✓" />
+            
+
+            
+
+            <!-- Contact Details -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-fullname">Full name</label>
+                <input type="text" id="contact-fullname" name="contact[fullname]" placeholder="Your full name" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-company">Company</label>
+                <input type="text" id="contact-company" name="contact[company]" placeholder="Company name" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-email">Business email</label>
+                <input type="email" id="contact-email" name="contact[email]" placeholder="you@company.com" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-phone">Phone</label>
+                <input type="tel" id="contact-phone" name="contact[phone]" placeholder="(555) 555-0123" required>
+              </div>
+            </div>
+
+            <!-- Product Items -->
+            <div id="items-container">
+              <div class="item-row" data-item-index="0">
+                <div class="form-group">
+                  <label>Manufacturer <span class="optional">(optional)</span></label>
+                  <input type="text" class="item-manufacturer" placeholder="e.g. HP">
+                </div>
+                <div class="form-group">
+                  <label>SKU / part number <span class="optional">(optional)</span></label>
+                  <input type="text" class="item-sku" placeholder="SKU / part number">
+                </div>
+                <div class="form-group form-group-qty">
+                  <label>Qty <span class="optional">(optional)</span></label>
+                  <input type="text" class="item-qty" placeholder="Qty">
+                </div>
+                <button type="button" class="btn-remove-item" style="display: none;">×</button>
+              </div>
+            </div>
+
+            <button type="button" class="btn-add-item">+ Add another item</button>
+
+            <!-- Budget -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="target-budget">Target budget <span class="optional">(optional)</span></label>
+                <input type="text" id="target-budget" name="contact[budget]" placeholder="$ USD">
+              </div>
+            </div>
+
+            <!-- Project details -->
+            <div class="form-group">
+              <label for="project-details">Project details <span class="optional">(optional)</span></label>
+              <textarea id="project-details" name="contact[body]" rows="3" placeholder="Delivery location, compatible alternatives, anything that helps us price it right."></textarea>
+            </div>
+
+            <!-- Hidden combined field -->
+            <input type="hidden" name="contact[items]" id="combined-data">
+
+            <button type="submit" class="form-submit">Submit quote request</button>
+
+            <p class="form-footer">
+              Need help? Call
+              <a href="tel:+13159304535">(315) 930-4535</a> Mon–Fri 9am–6pm ET.
+            </p>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var form = document.querySelector('.multi-step-form');
+    if (!form) return;
+
+    var itemsContainer = document.getElementById('items-container');
+    var btnAddItem = document.querySelector('.btn-add-item');
+
+    // Add item
+    if (btnAddItem) {
+      btnAddItem.addEventListener('click', function () {
+        var rows = itemsContainer.querySelectorAll('.item-row');
+        var newIndex = rows.length;
+        var row = document.createElement('div');
+        row.className = 'item-row';
+        row.setAttribute('data-item-index', newIndex);
+        row.innerHTML =
+          '<div class="form-group"><label>Manufacturer <span class="optional">(optional)</span></label><input type="text" class="item-manufacturer" placeholder="e.g. HP"></div>' +
+          '<div class="form-group"><label>SKU / part number <span class="optional">(optional)</span></label><input type="text" class="item-sku" placeholder="SKU / part number"></div>' +
+          '<div class="form-group form-group-qty"><label>Qty <span class="optional">(optional)</span></label><input type="text" class="item-qty" placeholder="Qty"></div>' +
+          '<button type="button" class="btn-remove-item">×</button>';
+        itemsContainer.appendChild(row);
+        row.querySelector('.btn-remove-item').addEventListener('click', function () {
+          row.remove();
+          updateRemoveButtons();
+        });
+        updateRemoveButtons();
+      });
+    }
+
+    // Remove item
+    document.querySelectorAll('.btn-remove-item').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        this.closest('.item-row').remove();
+        updateRemoveButtons();
+      });
+    });
+
+    function updateRemoveButtons() {
+      var rows = itemsContainer.querySelectorAll('.item-row');
+      rows.forEach(function (row) {
+        var btn = row.querySelector('.btn-remove-item');
+        btn.style.display = rows.length > 1 ? 'block' : 'none';
+      });
+    }
+
+    updateRemoveButtons();
+
+    // On submit — combine items into hidden field
+    form.addEventListener('submit', function () {
+      var items = [];
+      itemsContainer.querySelectorAll('.item-row').forEach(function (row, i) {
+        var mfr = row.querySelector('.item-manufacturer').value;
+        var sku = row.querySelector('.item-sku').value;
+        var qty = row.querySelector('.item-qty').value;
+        if (mfr || sku || qty) {
+          items.push((i + 1) + '. ' + (mfr || 'N/A') + ' | ' + (sku || 'N/A') + ' | Qty: ' + (qty || 'N/A'));
+        }
+      });
+      var hidden = document.getElementById('combined-data');
+      if (hidden && items.length) {
+        hidden.value = 'Items:\n' + items.join('\n');
+      }
+    });
+  });
+</script>
+
+
+</div>
+    </main>
+
+    <!-- BEGIN sections: footer-group -->

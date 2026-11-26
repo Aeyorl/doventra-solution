@@ -1,0 +1,21 @@
+{
+  "name": "DoventraSolution | Enterprise IT Hardware & Procurement",
+  "short_name": "DoventraSolution",
+  "description": "Enterprise IT hardware, servers, workstations, storage and networking solutions for businesses.",
+  "icons": [
+    {
+      "src": "/branding/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/branding/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#353FA3",
+  "background_color": "#F8FAFC",
+  "display": "standalone",
+  "start_url": "/"
+}
