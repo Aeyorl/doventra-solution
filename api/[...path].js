@@ -1,5 +1,1 @@
-const requestHandler = require('../server.js');
-
-module.exports = (req, res) => {
-  return requestHandler(req, res);
-};
+module.exports = require('./index.js');

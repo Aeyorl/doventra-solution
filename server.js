@@ -238,8 +238,20 @@ async function requestHandler(req, res) {
   }
 
   // ==========================================
-  // BACKEND REST APIs
+  // DELEGATE API & ADMIN TO API HANDLER
   // ==========================================
+  if (
+    pathname.startsWith('/api/') ||
+    pathname === '/admin' ||
+    pathname.startsWith('/admin/') ||
+    pathname === '/cart.js' ||
+    pathname.startsWith('/cart/') ||
+    pathname.startsWith('/search/suggest.json')
+  ) {
+    const apiHandler = require('./api/index.js');
+    return apiHandler(req, res);
+  }
+
 
   // 1. RFQ / Quote Submission API
   if (pathname === '/api/rfq' && method === 'POST') {
