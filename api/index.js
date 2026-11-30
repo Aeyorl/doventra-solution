@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const url = require('url');
 const crypto = require('crypto');
+const mailer = require('./mailer.js');
 
 // Load bundled data directly so Vercel includes them in the serverless bundle
 let memoryCatalog = [];
@@ -621,6 +622,8 @@ function routeRequest(req, res) {
       };
       memoryQuotes.unshift(newQuote);
       persistJson('quotes.json', memoryQuotes);
+      // Asynchronously dispatch notification emails
+      mailer.notifyNewRfq(newQuote).catch(err => console.error('[MAILER ASYNC ERROR]', err));
       return sendJson(res, 201, {
         success: true,
         quoteId,
@@ -635,6 +638,7 @@ function routeRequest(req, res) {
   if (cleanPath === '/upload-bom' && method === 'POST') {
     return parseBody(req).then(data => {
       if (!data.fileName || !data.fileData) return sendJson(res, 400, { success: false, error: 'Missing fileName or fileData' });
+      mailer.notifyBomUpload(data).catch(err => console.error('[MAILER ASYNC ERROR]', err));
       return sendJson(res, 200, { success: true, fileName: data.fileName, message: 'BOM received for engineering review.' });
     }).catch(e => sendJson(res, 500, { success: false, error: e.message }));
   }
@@ -664,6 +668,7 @@ function routeRequest(req, res) {
       };
       memoryOrders.unshift(newOrder);
       persistJson('orders.json', memoryOrders);
+      mailer.notifyNewOrder(newOrder).catch(err => console.error('[MAILER ASYNC ERROR]', err));
       return sendJson(res, 201, { success: true, orderId, order: newOrder, message: 'Order placed successfully.' });
     }).catch(e => sendJson(res, 500, { success: false, error: e.message }));
   }
@@ -903,7 +908,9 @@ function routeRequest(req, res) {
   // 17. Contact
   if (cleanPath === '/contact' && method === 'POST') {
     return parseBody(req).then(data => {
-      memoryContacts.unshift({ id: 'MSG-' + Date.now(), createdAt: new Date().toISOString(), ...data });
+      const contactItem = { id: 'MSG-' + Date.now(), createdAt: new Date().toISOString(), ...data };
+      memoryContacts.unshift(contactItem);
+      mailer.notifyNewContact(contactItem).catch(err => console.error('[MAILER ASYNC ERROR]', err));
       return sendJson(res, 200, { success: true, message: 'Message sent to Doventra Solution account team.' });
     }).catch(e => sendJson(res, 500, { success: false, error: e.message }));
   }
