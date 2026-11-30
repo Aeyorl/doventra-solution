@@ -15,7 +15,7 @@
     <link rel="manifest" href="/site.webmanifest">
     <meta name="theme-color" content="#353FA3">
 
-    <!-- Smartsupp Live Chat for DoventraSolution — Branded & Customized -->
+    <!-- Smartsupp Live Chat for DoventraSolution — Branded -->
     <script type="text/javascript">
     var _smartsupp = _smartsupp || {};
     _smartsupp.key = 'cf8ec19d0d5608b28fa3087c341a4d5aa7153099';
@@ -32,14 +32,6 @@
       c.type='text/javascript';c.charset='utf-8';c.async=true;
       c.src='https://www.smartsuppchat.com/loader.js?';s.parentNode.insertBefore(c,s);
     })(document);
-
-    // ── Post-load: proactive greeting & visitor context ──
-    smartsupp('on', 'rendered', function() {
-      // Proactive auto-message after 5 seconds for new visitors
-      setTimeout(function() {
-        smartsupp('chat:message', 'Welcome to DoventraSolution! Need help with enterprise IT hardware specs, volume pricing, or a custom quote? We\'re here to help.');
-      }, 5000);
-    });
 
     // Pass page context to agents
     smartsupp('variables', {
