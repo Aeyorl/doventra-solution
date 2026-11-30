@@ -246,10 +246,26 @@ async function notifyBomUpload(data) {
   });
 }
 
+// 5. Test connection
+async function verifySmtp() {
+  if (!SMTP_PASS) {
+    return { success: false, reason: 'SMTP_PASS is not set in environment variables' };
+  }
+  try {
+    const mailer = getTransporter();
+    await mailer.verify();
+    return { success: true, host: SMTP_HOST, user: SMTP_USER, port: SMTP_PORT };
+  } catch (err) {
+    return { success: false, error: err.message };
+  }
+}
+
 module.exports = {
   sendMail,
   notifyNewRfq,
   notifyNewOrder,
   notifyNewContact,
-  notifyBomUpload
+  notifyBomUpload,
+  verifySmtp
 };
+

@@ -29,7 +29,7 @@ function persistJson(filename, data) {
     try {
       const tmpPath = path.join('/tmp', filename);
       fs.writeFileSync(tmpPath, JSON.stringify(data, null, 2), 'utf8');
-    } catch (e2) {}
+    } catch (e2) { }
   }
 }
 
@@ -723,7 +723,7 @@ function routeRequest(req, res) {
       if (!data.id && !data.sku) return sendJson(res, 400, { success: false, error: 'id or sku required' });
       const idx = memoryCatalog.findIndex(p => p.id === data.id || p.sku.toLowerCase() === String(data.sku).toLowerCase());
       if (idx === -1) return sendJson(res, 404, { success: false, error: 'Product not found' });
-      ['title','brand','category','subcategory','stock','specs','image'].forEach(k => { if (data[k] !== undefined) memoryCatalog[idx][k] = data[k]; });
+      ['title', 'brand', 'category', 'subcategory', 'stock', 'specs', 'image'].forEach(k => { if (data[k] !== undefined) memoryCatalog[idx][k] = data[k]; });
       if (data.price !== undefined) memoryCatalog[idx].price = Number(data.price);
       if (data.inventory !== undefined) memoryCatalog[idx].inventory = Number(data.inventory);
       if (data.comparePrice !== undefined) memoryCatalog[idx].comparePrice = data.comparePrice ? Number(data.comparePrice) : null;
@@ -878,6 +878,23 @@ function routeRequest(req, res) {
         totalCatalogItems: memoryCatalog.length
       }
     });
+  }
+
+  // 14b. Admin Verify SMTP
+  if (cleanPath === '/admin/verify-smtp' && method === 'GET') {
+    const isAuthed = verifyAdminSession(req);
+    if (!isAuthed) return sendJson(res, 401, { success: false, error: 'Unauthorized' });
+    return mailer.verifySmtp().then(result => {
+      if (result.success) {
+        mailer.sendMail({
+          to: 'info@doventrasolution.com',
+          subject: '[System Verification] DoventraSolution Email Engine Active',
+          html: '<p>This is a live verification email from your production website at <strong>https://www.doventrasolution.com</strong>. Your SMTP email dispatch system is fully functional.</p>',
+          text: 'This is a live verification email from your production website. Your SMTP email dispatch is fully functional.'
+        });
+      }
+      return sendJson(res, 200, result);
+    }).catch(e => sendJson(res, 500, { success: false, error: e.message }));
   }
 
   // 15. Admin Portal Page
