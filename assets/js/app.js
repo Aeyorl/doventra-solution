@@ -788,7 +788,13 @@ document.addEventListener('DOMContentLoaded', function () {
             <span>Estimated Total</span>
             <span id="cart-drawer-total">$0.00</span>
           </div>
-          <button class="cart-checkout-btn" onclick="openCheckoutModal()">Proceed to Secure Checkout</button>
+          <button class="cart-checkout-btn" style="background:#353FA3; display:flex; align-items:center; justify-content:center; gap:8px;" onclick="startSupportCheckout()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            Proceed to Checkout via Live Chat
+          </button>
+          <div style="font-size:11px; color:#6B7280; text-align:center; margin:6px 0 10px;">
+            🔒 Order confirmation, invoice &amp; payment instructions are completed directly with support via Live Chat.
+          </div>
           <button class="cart-quote-btn" onclick="openQuoteModalForCart()">Request Bulk RFQ for this Cart</button>
         </div>
       `;
@@ -890,34 +896,49 @@ document.addEventListener('DOMContentLoaded', function () {
     document.body.style.overflow = '';
   };
 
-  window.openCheckoutModal = function () {
-    if (cart.length === 0) {
-      showToast('Cart is Empty', 'Please add hardware items before checking out.', 'error');
-      return;
+  window.startSupportCheckout = function (singleItem) {
+    if (typeof closeCartDrawer === 'function') closeCartDrawer();
+    if (typeof closeProductDetailModal === 'function') closeProductDetailModal();
+    if (typeof closeCheckoutModal === 'function') closeCheckoutModal();
+
+    let itemsList = [];
+    let totalAmount = 0;
+
+    if (singleItem) {
+      const qty = singleItem.quantity || 1;
+      const price = singleItem.price || 0;
+      totalAmount = price * qty;
+      itemsList.push(`• ${qty}x ${singleItem.title} (SKU: ${singleItem.sku || 'N/A'}) - $${(price * qty).toLocaleString('en-US', { minimumFractionDigits: 2 })}`);
+    } else if (cart && cart.length > 0) {
+      totalAmount = cart.reduce((s, i) => s + (i.price * i.quantity), 0);
+      itemsList = cart.map(i => `• ${i.quantity}x ${i.title} (SKU: ${i.sku || 'N/A'}) - $${(i.price * i.quantity).toLocaleString('en-US', { minimumFractionDigits: 2 })}`);
+    } else {
+      itemsList.push('• General Hardware Purchase Inquiry');
     }
-    closeCartDrawer();
-    const modal = document.getElementById('checkout-modal-backdrop');
-    const summary = document.getElementById('checkout-order-summary');
-    if (summary) {
-      const sub = cart.reduce((s, i) => s + (i.price * i.quantity), 0);
-      const ship = sub >= 2500 ? 0 : 75;
-      summary.innerHTML = `
-        <div style="font-weight:700;margin-bottom:8px;color:#111827;">Order Summary (${cart.length} item types):</div>
-        ${cart.map(i => `<div style="display:flex;justify-content:space-between;margin-bottom:4px;color:#4b5563;">
-          <span>${i.quantity}x ${i.title.slice(0, 45)}...</span>
-          <span style="font-weight:600;">$${(i.price * i.quantity).toFixed(2)}</span>
-        </div>`).join('')}
-        <div style="border-top:1px solid #e5e7eb;margin-top:8px;padding-top:8px;display:flex;justify-content:space-between;font-weight:700;color:#0D35A5;font-size:15px;">
-          <span>Total:</span>
-          <span>$${(sub + ship).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>
-        </div>
-      `;
+
+    const message = `Hello! I would like to purchase the following hardware:\n${itemsList.join('\n')}\n\nEstimated Total: $${totalAmount.toLocaleString('en-US', { minimumFractionDigits: 2 })}\nPlease provide payment and delivery instructions.`;
+
+    if (window.smartsupp) {
+      try {
+        smartsupp('variables', {
+          order_intent: 'Checkout Purchase',
+          order_total: '$' + totalAmount.toLocaleString('en-US', { minimumFractionDigits: 2 }),
+          order_items: itemsList.join(' | ')
+        });
+        smartsupp('chat:open');
+        smartsupp('chat:message', message);
+      } catch (err) {
+        console.warn('[Smartsupp Checkout Error]', err);
+      }
     }
-    if (modal) {
-      modal.classList.add('active');
-      document.body.style.overflow = 'hidden';
+
+    if (typeof showToast === 'function') {
+      showToast('Connecting to Support', 'Opening Live Chat with our sales specialist to complete your purchase...', 'success');
     }
   };
+
+  // Ensure any checkout trigger routes directly to Live Support chat
+  window.openCheckoutModal = window.startSupportCheckout;
 
   window.closeCheckoutModal = function () {
     const modal = document.getElementById('checkout-modal-backdrop');
@@ -1921,15 +1942,20 @@ document.addEventListener('DOMContentLoaded', function () {
                 </div>
               </div>
 
-              <!-- Cart & RFQ Actions -->
-              <div style="display:flex; gap:10px; margin-bottom:12px;">
-                <div style="display:flex; align-items:center; border:1.5px solid #CBD5E1; border-radius:6px; overflow:hidden;">
-                  <button type="button" onclick="adjustPdpQty(-1)" style="padding:10px 14px; background:#F8FAFC; border:none; cursor:pointer; font-weight:700; font-size:14px;">-</button>
-                  <input type="number" id="pdp-qty-input" value="1" min="1" max="999" style="width:48px; border:none; text-align:center; font-weight:700; font-size:14px; outline:none;" />
-                  <button type="button" onclick="adjustPdpQty(1)" style="padding:10px 14px; background:#F8FAFC; border:none; cursor:pointer; font-weight:700; font-size:14px;">+</button>
+              <!-- Cart & Chat to Buy Actions -->
+              <div style="display:flex; flex-direction:column; gap:8px; margin-bottom:12px;">
+                <div style="display:flex; gap:10px;">
+                  <div style="display:flex; align-items:center; border:1.5px solid #CBD5E1; border-radius:6px; overflow:hidden;">
+                    <button type="button" onclick="adjustPdpQty(-1)" style="padding:10px 14px; background:#F8FAFC; border:none; cursor:pointer; font-weight:700; font-size:14px;">-</button>
+                    <input type="number" id="pdp-qty-input" value="1" min="1" max="999" style="width:48px; border:none; text-align:center; font-weight:700; font-size:14px; outline:none;" />
+                    <button type="button" onclick="adjustPdpQty(1)" style="padding:10px 14px; background:#F8FAFC; border:none; cursor:pointer; font-weight:700; font-size:14px;">+</button>
+                  </div>
+                  <button type="button" class="btn-add-cart" style="flex:1; padding:12px 18px; font-size:14px;" onclick="addPdpToCart('${p.sku}')">
+                    Add to Cart
+                  </button>
                 </div>
-                <button type="button" class="btn-add-cart" style="flex:1; padding:12px 18px; font-size:14px;" onclick="addPdpToCart('${p.sku}')">
-                  Add to Procurement Cart
+                <button type="button" class="cart-checkout-btn" style="width:100%; padding:12px; font-size:14px; background:#353FA3; margin:0; display:flex; align-items:center; justify-content:center; gap:8px;" onclick="buyItemViaSupport('${p.sku}')">
+                  💬 Buy via Live Support Chat
                 </button>
               </div>
 
@@ -1993,6 +2019,20 @@ document.addEventListener('DOMContentLoaded', function () {
     }
     closeProductDetailModal();
     showToast(`Added ${qty}x ${p.title} to your procurement cart.`);
+  };
+
+  window.buyItemViaSupport = function(sku) {
+    const p = (window.productsCatalog || []).find(item => item.sku.toLowerCase() === sku.toLowerCase());
+    if (!p) return;
+    const qtyInput = document.getElementById('pdp-qty-input');
+    const qty = qtyInput ? (parseInt(qtyInput.value, 10) || 1) : 1;
+    window.startSupportCheckout({
+      id: p.id,
+      title: p.title,
+      sku: p.sku,
+      price: p.price,
+      quantity: qty
+    });
   };
 
   window.openQuoteModalForSku = function(sku, title) {
